@@ -1,0 +1,453 @@
+{
+  "tool": "scripts/generate_s0_cases.ts --fixed",
+  "seed": 20261127,
+  "caseCount": 29,
+  "faultFamiliesCovered": [
+    "F01",
+    "F02",
+    "F03",
+    "F04",
+    "F05",
+    "F06",
+    "F07",
+    "F08",
+    "F09",
+    "F10",
+    "F11",
+    "F12"
+  ],
+  "faultFamilyCount": 12,
+  "cases": [
+    {
+      "id": "F01-duplicate-key-same-page",
+      "kind": "fault",
+      "faultFamily": "F01",
+      "expectedVerdict": "INCOMPLETE",
+      "expectedCode": null,
+      "labels": [
+        "F01"
+      ],
+      "files": {
+        "trace.json": "fed648ab934fbd4c3120e170cebc1cb6c5ff3867c6c87190f53bc61c8d3b20da",
+        "output.jsonl": "7778b50f832d8f105b89e37d9804fce576d9c6f201390556fcd2ebaa9f335b47"
+      },
+      "notes": "Page 0 carries key id-002 twice with different record content. Output file matches the page multiset exactly, so the duplicate key is the only fault."
+    },
+    {
+      "id": "F02-duplicate-key-cross-page",
+      "kind": "fault",
+      "faultFamily": "F02",
+      "expectedVerdict": "INCOMPLETE",
+      "expectedCode": null,
+      "labels": [
+        "F02"
+      ],
+      "files": {
+        "trace.json": "a34a06de3e6484d0172e440266795175a237415ee7f37273d2718c57e05da5a0",
+        "output.jsonl": "7778b50f832d8f105b89e37d9804fce576d9c6f201390556fcd2ebaa9f335b47"
+      },
+      "notes": "Key id-002 appears on page 0 and page 1 with different content. Output file matches the page multiset exactly, so the cross-page duplicate is the only fault."
+    },
+    {
+      "id": "F03-duplicate-substitutes-missing",
+      "kind": "fault",
+      "faultFamily": "F03",
+      "expectedVerdict": "INCOMPLETE",
+      "expectedCode": null,
+      "labels": [
+        "F03"
+      ],
+      "files": {
+        "trace.json": "92064776c3d9217a0e7274141fc74dca7f2f75fe0983957c2a9cf90c9e6e9eba",
+        "output.jsonl": "d127b417fefd2252fc6b443b30a20d9cfc9a806b75d1791ff4c8329a102500b9"
+      },
+      "notes": "PROJECT_BOOK §12.1. Pages hold 6 rows (id-003 twice), unique keys 5 = expectedTotal, output holds the 5 unique rows. The duplicate row substitutes for a real record: page multiset (6) != output multiset (5)."
+    },
+    {
+      "id": "F04-return-cursor-cycle",
+      "kind": "fault",
+      "faultFamily": "F04",
+      "expectedVerdict": "INCOMPLETE",
+      "expectedCode": null,
+      "labels": [
+        "F04"
+      ],
+      "files": {
+        "trace.json": "9e71cbf5161266bc5d036a2d9f5f926f7d2ec85c80d72eb3d7c0aea1fd55d777",
+        "output.jsonl": "d127b417fefd2252fc6b443b30a20d9cfc9a806b75d1791ff4c8329a102500b9"
+      },
+      "notes": "Page 0 and page 1 both return cursor offset:2, so the cursor graph cycles. Request/return linkage is otherwise consistent; counts and output are clean."
+    },
+    {
+      "id": "F05-cursor-mismatch",
+      "kind": "fault",
+      "faultFamily": "F05",
+      "expectedVerdict": "INCOMPLETE",
+      "expectedCode": null,
+      "labels": [
+        "F05"
+      ],
+      "files": {
+        "trace.json": "9e3f373efedb9367779e5e6999ad6ec4d0acc73499148605533514d83a0af37d",
+        "output.jsonl": "3b65451d287283cad389b8717b2180dde93b1e083a244c9bbb062cd069202830"
+      },
+      "notes": "Page 0 returnCursor is offset:2, page 1 requestCursor is offset:3: the chain is broken. Counts, digests and output are clean."
+    },
+    {
+      "id": "F06-duplicate-page-digest",
+      "kind": "fault",
+      "faultFamily": "F06",
+      "expectedVerdict": "INCOMPLETE",
+      "expectedCode": null,
+      "labels": [
+        "F06",
+        "F02-overlap"
+      ],
+      "files": {
+        "trace.json": "a0406a6b65c6e13fe5e3ad1c622bb653546b6a1999ed7924d95b8cbc60343817",
+        "output.jsonl": "d0d300b7d2846c3d267cfcd454b28ae03f291dfa5c21143434fb82821dc34e1b"
+      },
+      "notes": "Pages 0 and 1 hold identical record lists, so their pageSha256 values are identical. OVERLAP: identical lists necessarily repeat the keys, so F02 also fires; F06 is distinguished by the repeated page digest."
+    },
+    {
+      "id": "F07-page-index-gap",
+      "kind": "fault",
+      "faultFamily": "F07",
+      "expectedVerdict": "INCOMPLETE",
+      "expectedCode": null,
+      "labels": [
+        "F07"
+      ],
+      "files": {
+        "trace.json": "b26246baf5363b1993f1798f31db2efeb0144882c78e5d5cc4898bfa44ebb198",
+        "output.jsonl": "3b65451d287283cad389b8717b2180dde93b1e083a244c9bbb062cd069202830"
+      },
+      "notes": "Page indices are 0, 2: page 1 is missing. Cursor values still link (offset:2), counts and output are clean."
+    },
+    {
+      "id": "F08-early-termination",
+      "kind": "fault",
+      "faultFamily": "F08",
+      "expectedVerdict": "INCOMPLETE",
+      "expectedCode": null,
+      "labels": [
+        "F08"
+      ],
+      "files": {
+        "trace.json": "164d45477158c6f2995b25eefdcec02593dfc7f9e3791d4af67ecb89e032c328",
+        "output.jsonl": "d76412e811b1d591ba9dafc9f77701d4e601f7141bf8192fdda871155125a0f1"
+      },
+      "notes": "Page 0 declares termination (hasMore=false, returnCursor=null) yet page 1 exists. Page 1 requestCursor is null, matching page 0's return, so no F05 overlap."
+    },
+    {
+      "id": "F09-hasmore-without-cursor",
+      "kind": "fault",
+      "faultFamily": "F09",
+      "expectedVerdict": "INCOMPLETE",
+      "expectedCode": null,
+      "labels": [
+        "F09"
+      ],
+      "files": {
+        "trace.json": "af954e26183eab6a55a26e85358bf020169d491774950fda68dfc1e4f3e7ba3d",
+        "output.jsonl": "d76412e811b1d591ba9dafc9f77701d4e601f7141bf8192fdda871155125a0f1"
+      },
+      "notes": "The only page has hasMore=true with returnCursor=null. Counts, digests and output are clean."
+    },
+    {
+      "id": "F10-output-missing-record",
+      "kind": "fault",
+      "faultFamily": "F10",
+      "expectedVerdict": "INCOMPLETE",
+      "expectedCode": null,
+      "labels": [
+        "F10"
+      ],
+      "files": {
+        "trace.json": "5e598777b27fef9226afd0425bce5e092ad44913ed06013dbb4497d3cdc9e6cb",
+        "output.jsonl": "d76412e811b1d591ba9dafc9f77701d4e601f7141bf8192fdda871155125a0f1"
+      },
+      "notes": "Trace pages hold id-001..id-003; the output file holds only id-001, id-002. output.sha256/recordCount describe the actual output file, so the fault is the missing row, not a metadata lie."
+    },
+    {
+      "id": "F11-output-extra-record",
+      "kind": "fault",
+      "faultFamily": "F11",
+      "expectedVerdict": "INCOMPLETE",
+      "expectedCode": null,
+      "labels": [
+        "F11"
+      ],
+      "files": {
+        "trace.json": "7ce2a6f7516784f9fec03332236c35b24443de4af850d043e47e442201d34ec9",
+        "output.jsonl": "5d76ca8782f1c3f88d031fe456b8596c4a4442d9416ec675245cf2cc0c021c83"
+      },
+      "notes": "Trace pages hold id-001, id-002; the output file additionally holds id-999. output.sha256/recordCount describe the actual output file."
+    },
+    {
+      "id": "F12-output-row-content-changed",
+      "kind": "fault",
+      "faultFamily": "F12",
+      "expectedVerdict": "INCOMPLETE",
+      "expectedCode": null,
+      "labels": [
+        "F12"
+      ],
+      "files": {
+        "trace.json": "2ce3fa8286bccd3cac717fce3d87e12ba8e9009f0a44e69cf7e2bd3e410fc58d",
+        "output.jsonl": "89229c0748d661744c086619515ca1522855eee71a214e97fb232cc47f172fc2"
+      },
+      "notes": "Output row id-001 has value 99 while the trace row has value 10: same key, different rowSha256. Counts and file metadata are consistent."
+    },
+    {
+      "id": "chain-not-closed",
+      "kind": "chain-not-closed",
+      "faultFamily": null,
+      "expectedVerdict": "INCOMPLETE",
+      "expectedCode": null,
+      "labels": [
+        "chain-not-closed"
+      ],
+      "files": {
+        "trace.json": "9b85d765bfa3e586aa4eb569fe1490ad495fc9081dcb3c6d1b9c0c074cc50bcd",
+        "output.jsonl": "3b65451d287283cad389b8717b2180dde93b1e083a244c9bbb062cd069202830"
+      },
+      "notes": "T012 (closes GAP-CHAIN-NOT-CLOSED). Last page declares hasMore=true and returns cursor offset:3, but no further page follows. Chain linkage, counts, digests and output are clean; the only fault is the unclosed chain."
+    },
+    {
+      "id": "clean-3-records",
+      "kind": "clean",
+      "faultFamily": null,
+      "expectedVerdict": "COMPLETE",
+      "expectedCode": null,
+      "labels": [],
+      "files": {
+        "trace.json": "0f1db1a1dfb5eb4efa6499a7ef758bddf1e228a2e42730dcbae8f364684558b9",
+        "output.jsonl": "3b65451d287283cad389b8717b2180dde93b1e083a244c9bbb062cd069202830"
+      },
+      "notes": "PROJECT_BOOK §12.3: same snapshot, same scope, authoritative total 3, 3 distinct keys, closed chain, output matches pages. COMPLETE-eligible."
+    },
+    {
+      "id": "clean-empty-page",
+      "kind": "clean",
+      "faultFamily": null,
+      "expectedVerdict": "COMPLETE",
+      "expectedCode": null,
+      "labels": [],
+      "files": {
+        "trace.json": "772a56b314273bb3fb335637282e7eeb3076ec561c3ae80d6dfa12a9db83dbe5",
+        "output.jsonl": "d76412e811b1d591ba9dafc9f77701d4e601f7141bf8192fdda871155125a0f1"
+      },
+      "notes": "Last page holds zero records (empty array) with hasMore=false and a pageSha256 of the empty list. An empty page is not a termination by itself (§0.4 rule 7); the chain closes normally. COMPLETE-eligible."
+    },
+    {
+      "id": "clean-sha256-keys",
+      "kind": "clean",
+      "faultFamily": null,
+      "expectedVerdict": "COMPLETE",
+      "expectedCode": null,
+      "labels": [],
+      "files": {
+        "trace.json": "43cbe2a9baf95bdf1835b3e3256d6a09ea86ac7520b8811e2b338a9d41577aa5",
+        "output.json": "87c2c5f78c4beea6b5e1a7e10136cd1f1677ade7ef972227dbb9abf5db73b410"
+      },
+      "notes": "Key encoding SHA256 (trace keys are sha256Hex(uuid)) and JSON_ARRAY output container. Output records carry the raw uuid values; the audit normalizes them the same way. COMPLETE-eligible."
+    },
+    {
+      "id": "proof-gap-expected-total-missing",
+      "kind": "proof-gap",
+      "faultFamily": null,
+      "expectedVerdict": "UNPROVABLE",
+      "expectedCode": null,
+      "labels": [
+        "proof-gap"
+      ],
+      "files": {
+        "trace.json": "63e2fdc867f7624f18cd49d0bb23d7bc9ba63509791a8f9929bfcd73f5b23276",
+        "output.jsonl": "3b65451d287283cad389b8717b2180dde93b1e083a244c9bbb062cd069202830"
+      },
+      "notes": "expectedTotal.value=null (PROJECT_BOOK §12.2, S0 fail-closed variant 1). No counter-evidence; the authoritative total is simply unknown."
+    },
+    {
+      "id": "proof-gap-snapshot-unknown",
+      "kind": "proof-gap",
+      "faultFamily": null,
+      "expectedVerdict": "UNPROVABLE",
+      "expectedCode": null,
+      "labels": [
+        "proof-gap"
+      ],
+      "files": {
+        "trace.json": "4df62f76b86c2a986d027e0c01032b8f3406c2436d149b5de7f2fd2bdf8d22cf",
+        "output.jsonl": "3b65451d287283cad389b8717b2180dde93b1e083a244c9bbb062cd069202830"
+      },
+      "notes": "snapshot.kind=UNKNOWN with id null (S0 fail-closed variant 2). expectedTotal.scopeSha256 still holds the scope fingerprint; null means unknown, not a conflicting value, so this is a gap, not a contradiction."
+    },
+    {
+      "id": "proof-gap-key-missing",
+      "kind": "proof-gap",
+      "faultFamily": null,
+      "expectedVerdict": "UNPROVABLE",
+      "expectedCode": null,
+      "labels": [
+        "proof-gap"
+      ],
+      "files": {
+        "trace.json": "2cbb881d9925d243db19b5486b1e2330606368f34f60e8db5e0eb5c74519f4a6",
+        "output.jsonl": "3b65451d287283cad389b8717b2180dde93b1e083a244c9bbb062cd069202830"
+      },
+      "notes": "No stable unique key declared (key.path/type/encoding null, uniqueWithinSnapshot false, S0 fail-closed variant 3). Page record key strings are still carried, but the key definition is missing."
+    },
+    {
+      "id": "proof-gap-records-not-captured",
+      "kind": "proof-gap",
+      "faultFamily": null,
+      "expectedVerdict": "UNPROVABLE",
+      "expectedCode": null,
+      "labels": [
+        "proof-gap"
+      ],
+      "files": {
+        "trace.json": "5217be9eb07e86710da7356a7d6a0e501a2ad6b7e877bc84e1a1ee74676ae3f9",
+        "output.jsonl": "d76412e811b1d591ba9dafc9f77701d4e601f7141bf8192fdda871155125a0f1"
+      },
+      "notes": "Page 1 recordsCaptured=false with records [] and pageSha256 null. Output holds the 2 captured records; expectedTotal (3) is not contradicted because the uncaptured page's content is unknown."
+    },
+    {
+      "id": "proof-gap-uncaptured-with-records",
+      "kind": "proof-gap",
+      "faultFamily": null,
+      "expectedVerdict": "UNPROVABLE",
+      "expectedCode": null,
+      "labels": [
+        "proof-gap",
+        "uncaptured-with-records"
+      ],
+      "files": {
+        "trace.json": "fe6a2d09c4462e90057eb87edc3e6172e8dbed2c5161de035e219e63ed83afe7",
+        "output.jsonl": "3b65451d287283cad389b8717b2180dde93b1e083a244c9bbb062cd069202830"
+      },
+      "notes": "T012 (closes GAP-UNCAUGHT-PAGE-WITH-RECORDS). Page 1 recordsCaptured=false but lists record id-003 with pageSha256 null. No counter-evidence (the page's content is not authoritative); the uncaptured page's records are excluded from M_pages on both engines."
+    },
+    {
+      "id": "proof-gap-output-not-provided",
+      "kind": "proof-gap",
+      "faultFamily": null,
+      "expectedVerdict": "UNPROVABLE",
+      "expectedCode": null,
+      "labels": [
+        "proof-gap"
+      ],
+      "files": {
+        "trace.json": "2efea813ed2fc73a6878bf4ea0ba259351f435e1e3af80b3b3753c5291df51ce"
+      },
+      "notes": "No output file provided (output.path/sha256/recordCount null). No output file is written for this case. The trace itself is clean; the audit simply has nothing to reconcile against."
+    },
+    {
+      "id": "proof-gap-user-asserted-total",
+      "kind": "proof-gap",
+      "faultFamily": null,
+      "expectedVerdict": "UNPROVABLE",
+      "expectedCode": null,
+      "labels": [
+        "proof-gap"
+      ],
+      "files": {
+        "trace.json": "bd22095759b9c78a16e7dbc938c76dc31ba3ad7a10fb3eab83c63c63554e538d",
+        "output.jsonl": "3b65451d287283cad389b8717b2180dde93b1e083a244c9bbb062cd069202830"
+      },
+      "notes": "expectedTotal.value (3) matches the counts, but its basis is USER_ASSERTED, not SOURCE_COUNT: the total is not authoritative, so COMPLETE is unattainable."
+    },
+    {
+      "id": "proof-gap-scope-omitted",
+      "kind": "proof-gap",
+      "faultFamily": null,
+      "expectedVerdict": "UNPROVABLE",
+      "expectedCode": null,
+      "labels": [
+        "proof-gap",
+        "decision-10"
+      ],
+      "files": {
+        "trace.json": "83208e5dc003fed20e1b269d541fa83baf20b8d09110d6e8b5f23a8b27e738c0",
+        "output.jsonl": "3b65451d287283cad389b8717b2180dde93b1e083a244c9bbb062cd069202830"
+      },
+      "notes": "scope.sha256 omitted (scope: {}). Everything else is COMPLETE-eligible; the missing scope fingerprint alone caps the verdict at UNPROVABLE (TRACE_CONTRACT §8 decision 10)."
+    },
+    {
+      "id": "invalid-input-protocol-relative-cursor",
+      "kind": "invalid-input",
+      "faultFamily": null,
+      "expectedVerdict": "INVALID_INPUT",
+      "expectedCode": "CURSOR_CREDENTIAL",
+      "labels": [
+        "invalid-input"
+      ],
+      "files": {
+        "trace.json": "2c6a55cb391899e81f008cb361ae9ca2ad279696801a08970e21685195c1754f",
+        "output.jsonl": "3b65451d287283cad389b8717b2180dde93b1e083a244c9bbb062cd069202830"
+      },
+      "notes": "F5 carry-forward: a protocol-relative PLAIN cursor //evil.com/x passes the schema but must be rejected by the validator (CURSOR_CREDENTIAL)."
+    },
+    {
+      "id": "invalid-input-credential-cursor",
+      "kind": "invalid-input",
+      "faultFamily": null,
+      "expectedVerdict": "INVALID_INPUT",
+      "expectedCode": "CURSOR_CREDENTIAL",
+      "labels": [
+        "invalid-input"
+      ],
+      "files": {
+        "trace.json": "25e01e039eeabfb240d892b17e9447ea9d1c1f3b12c1115cd1261180beeb2df3",
+        "output.jsonl": "3b65451d287283cad389b8717b2180dde93b1e083a244c9bbb062cd069202830"
+      },
+      "notes": "A PLAIN cursor carrying a credential query parameter (?api_key=) must be rejected by the validator (CURSOR_CREDENTIAL)."
+    },
+    {
+      "id": "invalid-input-scope-sha256-null",
+      "kind": "invalid-input",
+      "faultFamily": null,
+      "expectedVerdict": "INVALID_INPUT",
+      "expectedCode": "SCHEMA_VIOLATION",
+      "labels": [
+        "invalid-input"
+      ],
+      "files": {
+        "trace.json": "cffeff3b64ca76366922f61b91a9a783b89754b9cecfb1cb01b8603d2c656a99",
+        "output.jsonl": "3b65451d287283cad389b8717b2180dde93b1e083a244c9bbb062cd069202830"
+      },
+      "notes": "scope.sha256: null is a schema violation (TRACE_CONTRACT §8 decision 10: the key may be omitted, but null is not allowed)."
+    },
+    {
+      "id": "invalid-input-duplicate-property",
+      "kind": "invalid-input",
+      "faultFamily": null,
+      "expectedVerdict": "INVALID_INPUT",
+      "expectedCode": "DUPLICATE_PROPERTY",
+      "labels": [
+        "invalid-input"
+      ],
+      "files": {
+        "trace.json": "dc591e46fd64fe69dac15e18e0cbdd87d15af03f7012c309c046467bf4bd4a6d",
+        "output.jsonl": "3b65451d287283cad389b8717b2180dde93b1e083a244c9bbb062cd069202830"
+      },
+      "notes": "Raw-text case: the trace JSON contains the \"schema\" property twice. The parse layer must reject it with DUPLICATE_PROPERTY."
+    },
+    {
+      "id": "invalid-input-malformed-json",
+      "kind": "invalid-input",
+      "faultFamily": null,
+      "expectedVerdict": "INVALID_INPUT",
+      "expectedCode": "PARSE_ERROR",
+      "labels": [
+        "invalid-input"
+      ],
+      "files": {
+        "trace.json": "8b025136d7d3c6bd9be51675fea81fb1c65b959104a977ee12f30f9a5c506bf0",
+        "output.jsonl": "3b65451d287283cad389b8717b2180dde93b1e083a244c9bbb062cd069202830"
+      },
+      "notes": "Raw-text case: the trace JSON is truncated at 60% of its length. The parse layer must reject it with PARSE_ERROR."
+    }
+  ]
+}

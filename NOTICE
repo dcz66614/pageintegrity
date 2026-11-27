@@ -1,0 +1,53 @@
+PageIntegrity — third-party notices
+===================================
+
+The first-party source of this project is licensed under the MIT License
+(see LICENSE). The project also uses third-party software; the complete,
+machine-readable list is release/SBOM.spdx.json, and every locked
+package's licence was verified from its installed package.json by
+`pnpm audit:licenses` (106 distinct packages: 77 MIT, 14 Apache-2.0,
+6 BSD-2-Clause, 2 BSD-3-Clause, 5 ISC, 2 BlueOak-1.0.0).
+
+Apache License 2.0
+------------------
+The following packages are licensed under the Apache License, Version 2.0
+(see each package's own LICENSE file under node_modules/.pnpm, and the
+SBOM for exact versions and repository URLs):
+
+- @eslint/config-array 0.23.6
+- @eslint/config-helpers 0.7.0
+- @eslint/core 1.2.1
+- @eslint/object-schema 3.0.5
+- @eslint/plugin-kit 0.7.3
+- @humanfs/core 0.19.2
+- @humanfs/node 0.16.8
+- @humanfs/types 0.15.0
+- @humanwhocodes/module-importer 1.0.1
+- @humanwhocodes/retry 0.4.3
+- canonicalize 5.1.0 (RFC 8785 JSON Canonicalization Scheme implementation)
+- eslint-visitor-keys 3.4.3 and 5.0.1
+- typescript 5.9.3
+
+Only `canonicalize` (plus its transitive dependencies, which are
+MIT-licensed) is loaded by the shipped engines: the CLI loads it from
+node_modules and the Web UI vendors a copy into dist-web/vendor/. The
+other Apache-2.0 packages are build/test tooling (ESLint, TypeScript)
+and are not shipped in the running product.
+
+BlueOak Model License 1.0.0
+----------------------------
+Two transitive packages of the ESLint toolchain are licensed under the
+BlueOak Model License 1.0.0, a permissive licence:
+
+- @isaacs/nonrecursive-glob-match 1.1.0
+- minimatch 11.0.9
+
+They are accepted explicitly (see scripts/audit_licenses.mjs); they
+cannot be removed without dropping the lint toolchain, and they are
+build/test-only — not loaded by the shipped CLI or Web UI.
+
+No GPL/AGPL software
+---------------------
+No GPL-, AGPL- or otherwise copyleft-licensed dependency is included,
+and no dependency has an unknown or unverifiable licence.
+`pnpm audit:licenses` fails the build if that ever changes.

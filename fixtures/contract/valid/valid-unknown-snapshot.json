@@ -1,0 +1,59 @@
+{
+  "schema": "pageintegrity.trace/v1",
+  "run": {
+    "id": "synthetic-run-001",
+    "startedAt": "2026-11-27T00:00:00Z",
+    "finishedAt": "2026-11-27T00:00:02Z",
+    "source": {
+      "kind": "GENERIC",
+      "label": "synthetic-demo",
+      "producer": "demo-recorder",
+      "producerVersion": "1.0.0"
+    }
+  },
+  "capture": {
+    "mode": "INSTRUMENTED"
+  },
+  "scope": {},
+  "snapshot": {
+    "kind": "UNKNOWN",
+    "id": null,
+    "capturedAt": null,
+    "scopeSha256": null
+  },
+  "key": {
+    "path": null,
+    "type": null,
+    "encoding": null,
+    "uniqueWithinSnapshot": false,
+    "uniquenessBasis": "UNKNOWN"
+  },
+  "expectedTotal": {
+    "value": null,
+    "basis": "UNKNOWN",
+    "snapshotId": null,
+    "scopeSha256": null
+  },
+  "pages": [
+    {
+      "index": 0,
+      "requestCursor": null,
+      "returnCursor": null,
+      "hasMore": false,
+      "recordsCaptured": true,
+      "records": [
+        {
+          "key": "x",
+          "rowSha256": "61d1625b6758ed9ab5073d0e0bb3959d659e7841d40be32404c8e642a5af5fcc"
+        }
+      ],
+      "pageSha256": "480f2eaca4478807be6166e2edbbf10622ba655f1945a9c6e01f6b3959824060"
+    }
+  ],
+  "output": {
+    "path": null,
+    "format": "JSONL",
+    "sha256": null,
+    "recordCount": null
+  }
+}

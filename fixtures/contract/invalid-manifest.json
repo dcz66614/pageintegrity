@@ -1,0 +1,157 @@
+{
+  "files": [
+    {
+      "file": "invalid-wrong-schema-value.json",
+      "reason": "schema 不是 pageintegrity.trace/v1",
+      "keyword": "const",
+      "path": "/schema"
+    },
+    {
+      "file": "invalid-missing-field.json",
+      "reason": "缺少必填字段 expectedTotal",
+      "keyword": "required",
+      "path": "",
+      "missingProperty": "expectedTotal"
+    },
+    {
+      "file": "invalid-extra-property.json",
+      "reason": "顶层多余属性 extraField",
+      "keyword": "additionalProperties",
+      "path": "",
+      "additionalProperty": "extraField"
+    },
+    {
+      "file": "invalid-bad-enum-source.json",
+      "reason": "run.source.kind 不在枚举内",
+      "keyword": "enum",
+      "path": "/run/source/kind"
+    },
+    {
+      "file": "invalid-bad-sha256.json",
+      "reason": "scope.sha256 不是 64 位十六进制",
+      "keyword": "pattern",
+      "path": "/scope/sha256"
+    },
+    {
+      "file": "invalid-scope-sha256-null.json",
+      "reason": "scope.sha256 为 null（§8 决策 10：可缺省、不可为 null）",
+      "keyword": "type",
+      "path": "/scope/sha256"
+    },
+    {
+      "file": "invalid-uppercase-sha256.json",
+      "reason": "scope.sha256 含大写字母（§8.1：只接受小写 hex）",
+      "keyword": "pattern",
+      "path": "/scope/sha256"
+    },
+    {
+      "file": "invalid-bad-datetime.json",
+      "reason": "run.startedAt 不是 ISO-8601 UTC",
+      "keyword": "format",
+      "path": "/run/startedAt"
+    },
+    {
+      "file": "invalid-empty-pages.json",
+      "reason": "pages 为空数组（至少一页）",
+      "keyword": "minItems",
+      "path": "/pages"
+    },
+    {
+      "file": "invalid-first-page-cursor.json",
+      "reason": "第一页 requestCursor 非 null",
+      "keyword": "type",
+      "path": "/pages/0/requestCursor"
+    },
+    {
+      "file": "invalid-first-page-index.json",
+      "reason": "第一页 index 不是 0",
+      "keyword": "const",
+      "path": "/pages/0/index"
+    },
+    {
+      "file": "invalid-bad-cursor-encoding.json",
+      "reason": "游标 encoding 不在枚举内",
+      "keyword": "enum",
+      "path": "/pages/0/returnCursor/encoding"
+    },
+    {
+      "file": "invalid-plain-url-cursor.json",
+      "reason": "PLAIN 游标是完整 URL（§0.2 禁止）",
+      "keyword": "not",
+      "path": "/pages/0/returnCursor/value"
+    },
+    {
+      "file": "invalid-sha256-cursor-value.json",
+      "reason": "SHA256 游标 value 不是 64 位摘要",
+      "keyword": "pattern",
+      "path": "/pages/0/returnCursor/value"
+    },
+    {
+      "file": "invalid-integer-key-format.json",
+      "reason": "INTEGER 键 '007' 有前导零（§0.2）",
+      "keyword": "pattern",
+      "path": "/pages/0/records/0/key"
+    },
+    {
+      "file": "invalid-uuid-key-format.json",
+      "reason": "UUID 键含大写字母（§0.2 要求小写）",
+      "keyword": "pattern",
+      "path": "/pages/0/records/0/key"
+    },
+    {
+      "file": "invalid-sha256-key-format.json",
+      "reason": "SHA256 编码下记录 key 不是 64 位摘要",
+      "keyword": "pattern",
+      "path": "/pages/0/records/0/key"
+    },
+    {
+      "file": "invalid-bad-output-format.json",
+      "reason": "output.format 不在枚举内",
+      "keyword": "enum",
+      "path": "/output/format"
+    },
+    {
+      "file": "invalid-absolute-output-path.json",
+      "reason": "output.path 是绝对路径",
+      "keyword": "pattern",
+      "path": "/output/path"
+    },
+    {
+      "file": "invalid-dotdot-output-path.json",
+      "reason": "output.path 含 .. 穿越",
+      "keyword": "pattern",
+      "path": "/output/path"
+    },
+    {
+      "file": "invalid-negative-expected-total.json",
+      "reason": "expectedTotal.value 为负数",
+      "keyword": "minimum",
+      "path": "/expectedTotal/value"
+    },
+    {
+      "file": "invalid-bad-record-sha.json",
+      "reason": "records[].rowSha256 不是 64 位摘要",
+      "keyword": "pattern",
+      "path": "/pages/0/records/0/rowSha256"
+    },
+    {
+      "file": "invalid-too-many-pages.json",
+      "reason": "1,001 页，超过 §0.6 的 1,000 页上限",
+      "keyword": "maxItems",
+      "path": "/pages"
+    },
+    {
+      "file": "invalid-duplicate-property.json",
+      "reason": "同一对象内 schema 键重复出现两次（§0.6 拒绝重复属性）",
+      "keyword": "duplicate-key",
+      "path": ""
+    },
+    {
+      "file": "invalid-malformed-json.json",
+      "reason": "JSON 截断、无法解析",
+      "keyword": "parse",
+      "path": ""
+    }
+  ],
+  "note": "Each listed file must FAIL validation against specs/pageintegrity.trace.v1.schema.json with the stated Ajv keyword at the stated instancePath (or fail at the stated parse stage)."
+}

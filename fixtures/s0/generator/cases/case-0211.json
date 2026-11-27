@@ -1,0 +1,205 @@
+{
+  "caseId": "case-0211",
+  "seed": 20261127,
+  "index": 211,
+  "labels": [
+    "F08"
+  ],
+  "expectedVerdict": "INCOMPLETE",
+  "trace": {
+    "schema": "pageintegrity.trace/v1",
+    "run": {
+      "id": "s0-case-0211",
+      "startedAt": "2026-11-27T00:00:00Z",
+      "finishedAt": "2026-11-27T00:00:02Z",
+      "source": {
+        "kind": "GENERIC",
+        "label": "synthetic-s0",
+        "producer": "s0-fixture-generator",
+        "producerVersion": "1.0.0"
+      }
+    },
+    "capture": {
+      "mode": "INSTRUMENTED"
+    },
+    "scope": {
+      "sha256": "d569bfb6a13fb85201fdc9c0b585bfbf9125abccddbbd4a315fd609048f8b77c"
+    },
+    "snapshot": {
+      "kind": "SOURCE_SNAPSHOT",
+      "id": "snapshot-2026-11-27-s0",
+      "capturedAt": "2026-11-27T00:00:00Z",
+      "scopeSha256": "d569bfb6a13fb85201fdc9c0b585bfbf9125abccddbbd4a315fd609048f8b77c"
+    },
+    "key": {
+      "path": "/id",
+      "type": "STRING",
+      "encoding": "PLAIN",
+      "uniqueWithinSnapshot": true,
+      "uniquenessBasis": "SOURCE_CONSTRAINT"
+    },
+    "expectedTotal": {
+      "value": 12,
+      "basis": "SOURCE_COUNT",
+      "snapshotId": "snapshot-2026-11-27-s0",
+      "scopeSha256": "d569bfb6a13fb85201fdc9c0b585bfbf9125abccddbbd4a315fd609048f8b77c"
+    },
+    "pages": [
+      {
+        "index": 0,
+        "requestCursor": null,
+        "returnCursor": null,
+        "hasMore": false,
+        "recordsCaptured": true,
+        "records": [
+          {
+            "key": "id-001",
+            "rowSha256": "e360ea795561bad28b136cf22638d704fde8a0226715774390022841fa7101d8"
+          },
+          {
+            "key": "id-002",
+            "rowSha256": "1ee3c71f85853acaf636b307fb2df798a3dc0d0f5a3673c7fd9680acd7a9e160"
+          },
+          {
+            "key": "id-003",
+            "rowSha256": "90257e5a005eb2926ef8c2a09e197d823eaae4ed75f04c6d89d76d12dfbf6712"
+          },
+          {
+            "key": "id-004",
+            "rowSha256": "e3b747589dee94357f360de45fce3a0a40aef66650c76fb538f77ca886e60ead"
+          },
+          {
+            "key": "id-005",
+            "rowSha256": "ccb9d263d8eedf184ebc8f022d6b640af961cb13a3be1ad619cd0a1fcf96df24"
+          }
+        ],
+        "pageSha256": "644cac01acefb0e726ed6609af95e94f63f9e6ec59363d447dbd181a7bf1f4fc"
+      },
+      {
+        "index": 1,
+        "requestCursor": null,
+        "returnCursor": {
+          "encoding": "PLAIN",
+          "value": "page:2"
+        },
+        "hasMore": true,
+        "recordsCaptured": true,
+        "records": [
+          {
+            "key": "id-006",
+            "rowSha256": "b45fb925c267a94ecdac0ad187b3632947c8ca95cfc1fc8c03395b224aa7f37c"
+          },
+          {
+            "key": "id-007",
+            "rowSha256": "59239c28b5a61d32c5e80f2f313154d79583da173d3f49b95f07007a641a5a3a"
+          },
+          {
+            "key": "id-008",
+            "rowSha256": "d3c62033f5eca09bfb9692a65e0cdeea16ac11ed58bebf32da2596fd82eb2232"
+          },
+          {
+            "key": "id-009",
+            "rowSha256": "6d2099c07a9c0c0c5f3fe21e7e34e131e2b1d45922392222196e08a8fdd456ec"
+          },
+          {
+            "key": "id-010",
+            "rowSha256": "9489b6c9954bed852cd0f5355995ff31347a38bd9147b5c5948493019553f6ff"
+          }
+        ],
+        "pageSha256": "04f135871fb1e28340539133b0e213a213351a0fa688851a9f3b7f39346b1c89"
+      },
+      {
+        "index": 2,
+        "requestCursor": {
+          "encoding": "PLAIN",
+          "value": "page:2"
+        },
+        "returnCursor": null,
+        "hasMore": false,
+        "recordsCaptured": true,
+        "records": [
+          {
+            "key": "id-011",
+            "rowSha256": "368eeb32a5fb1d8342ed6fd78a26e908434cd389f1913ff42908598426451f88"
+          },
+          {
+            "key": "id-012",
+            "rowSha256": "3c3448aa20275d9190b479cebd6a621237ef0e1bc38b0e9c6510e7c0e1d61107"
+          }
+        ],
+        "pageSha256": "48fae22d58a3ef330812ee3848ba1355883ecbe9ff4724f199819d35293b8e7d"
+      }
+    ],
+    "output": {
+      "path": "output.jsonl",
+      "format": "JSONL",
+      "sha256": "eda43ad8be829a3493ad320f18715d0af89712fc944bc7ab882909c5d6577a6c",
+      "recordCount": 12
+    }
+  },
+  "output": {
+    "format": "JSONL",
+    "records": [
+      {
+        "id": "id-001",
+        "name": "eta",
+        "value": 827
+      },
+      {
+        "id": "id-002",
+        "name": "zeta",
+        "value": 686
+      },
+      {
+        "id": "id-003",
+        "name": "beta",
+        "value": 586
+      },
+      {
+        "id": "id-004",
+        "name": "alpha",
+        "value": 614
+      },
+      {
+        "id": "id-005",
+        "name": "zeta",
+        "value": 759
+      },
+      {
+        "id": "id-006",
+        "name": "alpha",
+        "value": 755
+      },
+      {
+        "id": "id-007",
+        "name": "eta",
+        "value": 506
+      },
+      {
+        "id": "id-008",
+        "name": "eta",
+        "value": 687
+      },
+      {
+        "id": "id-009",
+        "name": "epsilon",
+        "value": 746
+      },
+      {
+        "id": "id-010",
+        "name": "beta",
+        "value": 590
+      },
+      {
+        "id": "id-011",
+        "name": "gamma",
+        "value": 43
+      },
+      {
+        "id": "id-012",
+        "name": "theta",
+        "value": 578
+      }
+    ]
+  }
+}

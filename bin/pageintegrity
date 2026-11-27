@@ -1,0 +1,33 @@
+#!/usr/bin/env node
+/**
+ * PageIntegrity CLI launcher (P034-T010).
+ *
+ * Prefers the built output (`dist/cli/main.js`, produced by
+ * `pnpm build`); falls back to the TypeScript source
+ * (`src/cli/main.ts`, run by Node 24's built-in type stripping) so the
+ * CLI also works on a fresh checkout before any build. Either way the
+ * same `main(argv)` runs and its return value becomes the process exit
+ * code (PROJECT_BOOK §9.3: 0/1/2/3/4).
+ *
+ * Only erasable JavaScript is used here (no TypeScript syntax), so
+ * this file runs under plain `node` with no flags.
+ */
+import { existsSync } from "node:fs";
+import { dirname, join } from "node:path";
+import { fileURLToPath, pathToFileURL } from "node:url";
+
+const root = join(dirname(fileURLToPath(import.meta.url)), "..");
+const built = join(root, "dist", "cli", "main.js");
+const target = existsSync(built)
+  ? built
+  : join(root, "src", "cli", "main.ts");
+
+try {
+  const { main } = await import(pathToFileURL(target).href);
+  process.exitCode = main(process.argv.slice(2));
+} catch (error) {
+  process.stderr.write(
+    `internal error: ${error instanceof Error ? error.message : String(error)}\n`,
+  );
+  process.exitCode = 4;
+}

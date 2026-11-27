@@ -1,0 +1,81 @@
+{
+  "schema": "pageintegrity.trace/v1",
+  "run": {
+    "id": "s0-clean-sha256-keys",
+    "startedAt": "2026-11-27T00:00:00Z",
+    "finishedAt": "2026-11-27T00:00:02Z",
+    "source": {
+      "kind": "GENERIC",
+      "label": "synthetic-s0",
+      "producer": "s0-fixture-generator",
+      "producerVersion": "1.0.0"
+    }
+  },
+  "capture": {
+    "mode": "INSTRUMENTED"
+  },
+  "scope": {
+    "sha256": "d569bfb6a13fb85201fdc9c0b585bfbf9125abccddbbd4a315fd609048f8b77c"
+  },
+  "snapshot": {
+    "kind": "SOURCE_SNAPSHOT",
+    "id": "snapshot-2026-11-27-s0",
+    "capturedAt": "2026-11-27T00:00:00Z",
+    "scopeSha256": "d569bfb6a13fb85201fdc9c0b585bfbf9125abccddbbd4a315fd609048f8b77c"
+  },
+  "key": {
+    "path": "/uuid",
+    "type": "UUID",
+    "encoding": "SHA256",
+    "uniqueWithinSnapshot": true,
+    "uniquenessBasis": "SOURCE_CONSTRAINT"
+  },
+  "expectedTotal": {
+    "value": 2,
+    "basis": "SOURCE_COUNT",
+    "snapshotId": "snapshot-2026-11-27-s0",
+    "scopeSha256": "d569bfb6a13fb85201fdc9c0b585bfbf9125abccddbbd4a315fd609048f8b77c"
+  },
+  "pages": [
+    {
+      "index": 0,
+      "requestCursor": null,
+      "returnCursor": {
+        "encoding": "SHA256",
+        "value": "96e07906b66d6b45e65ed29ba5406dbb0bc6426604264f7c16b4aa2bc772da73"
+      },
+      "hasMore": true,
+      "recordsCaptured": true,
+      "records": [
+        {
+          "key": "bd7662a5eeb41614e720d477abfcb2272e19a8a70a93b7e3bc8560d44ad326e9",
+          "rowSha256": "7cda3aa9e3927902a03c10e26828f1ee52d348e8b0f01abdc60e23a89d517593"
+        }
+      ],
+      "pageSha256": "46578b07fb0ce60e49646b4c325b94e68ba055e4ef50e6f620087abd0a67b755"
+    },
+    {
+      "index": 1,
+      "requestCursor": {
+        "encoding": "SHA256",
+        "value": "96e07906b66d6b45e65ed29ba5406dbb0bc6426604264f7c16b4aa2bc772da73"
+      },
+      "returnCursor": null,
+      "hasMore": false,
+      "recordsCaptured": true,
+      "records": [
+        {
+          "key": "b454f82c5857ebabf342b7258e5cf7def78b7cd975814119462973de9a38df10",
+          "rowSha256": "29df31f523ac9654a733ce0e0ec89801842b1a9fbc73142071b7c14d0ff28ee5"
+        }
+      ],
+      "pageSha256": "cffb744edde975e041dc1f25258bafe72798ee8d9dc788992248a91e3df9d746"
+    }
+  ],
+  "output": {
+    "path": "output.json",
+    "format": "JSON_ARRAY",
+    "sha256": "87c2c5f78c4beea6b5e1a7e10136cd1f1677ade7ef972227dbb9abf5db73b410",
+    "recordCount": 2
+  }
+}

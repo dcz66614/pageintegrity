@@ -1,0 +1,81 @@
+{
+  "schema": "pageintegrity.trace/v1",
+  "run": {
+    "id": "synthetic-run-003",
+    "startedAt": "2026-11-27T02:00:00Z",
+    "finishedAt": "2026-11-27T02:00:03Z",
+    "source": {
+      "kind": "N8N",
+      "label": "synthetic-n8n",
+      "producer": "demo-recorder",
+      "producerVersion": "1.0.0"
+    }
+  },
+  "capture": {
+    "mode": "MANUAL"
+  },
+  "scope": {
+    "sha256": "8311051a2fd621a06e8d7c664e5f8fd746afa894fc07df5989e7a9830f716142"
+  },
+  "snapshot": {
+    "kind": "SOURCE_SNAPSHOT",
+    "id": "snapshot-2026-11-27-001",
+    "capturedAt": "2026-11-27T00:00:00Z",
+    "scopeSha256": "8311051a2fd621a06e8d7c664e5f8fd746afa894fc07df5989e7a9830f716142"
+  },
+  "key": {
+    "path": "/uuid",
+    "type": "UUID",
+    "encoding": "SHA256",
+    "uniqueWithinSnapshot": true,
+    "uniquenessBasis": "USER_ASSERTED"
+  },
+  "expectedTotal": {
+    "value": null,
+    "basis": "UNKNOWN",
+    "snapshotId": null,
+    "scopeSha256": null
+  },
+  "pages": [
+    {
+      "index": 0,
+      "requestCursor": null,
+      "returnCursor": {
+        "encoding": "SHA256",
+        "value": "aaf6f9e1a0d69e4a359fac3cf9eea2cd7c60b2e0dc5e45c5a746303a3f7bdebe"
+      },
+      "hasMore": true,
+      "recordsCaptured": true,
+      "records": [
+        {
+          "key": "cd51ac9a663b94560f978bfb0b4cc98cf389eaab0986f272cd6e6a69eb6adf3f",
+          "rowSha256": "0430b66d010e5e4a52300fc2414cb3edba8151776ee60221b6877bfd4cfe3763"
+        }
+      ],
+      "pageSha256": "af326541e8ebfb91cc42155d328045a2c1be771e58c8c684217daff30e7c4db1"
+    },
+    {
+      "index": 1,
+      "requestCursor": {
+        "encoding": "SHA256",
+        "value": "aaf6f9e1a0d69e4a359fac3cf9eea2cd7c60b2e0dc5e45c5a746303a3f7bdebe"
+      },
+      "returnCursor": null,
+      "hasMore": false,
+      "recordsCaptured": true,
+      "records": [
+        {
+          "key": "5e320ee1c6f38797545a082e7f672a7f3913f200187c20a7aefee20cdcb13444",
+          "rowSha256": "d39b6632af0a07c60f1a9eafb96b5a29245bcc13324ce2572e98cad869f2b255"
+        }
+      ],
+      "pageSha256": "9bfe8639e34de21e7ad04d19752a66b3868bb8c105a6842d8b06be4cc2f59840"
+    }
+  ],
+  "output": {
+    "path": null,
+    "format": "JSONL",
+    "sha256": null,
+    "recordCount": null
+  }
+}
