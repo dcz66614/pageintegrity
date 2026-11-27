@@ -1,0 +1,42 @@
+# P034 PageIntegrity — contract summary hashes
+# Contract ID: PI-TRACE-V1-FROZEN-2026-11-27
+# Spec version: 1.0.0 (PROJECT_BOOK.md / IMPLEMENTATION_PLAN.md)
+# Frozen fields: 36 (PROJECT_BOOK §0.2 has 34 table rows; run.startedAt/finishedAt and run.source.producer/producerVersion are split into separate rows in specs/TRACE_CONTRACT.md §1)
+# Recompute: node scripts/test-contract.mjs  (verifies every line below)
+# This file hashes itself out: it is NOT listed here.
+
+8fa0326f029af966fb37314a36f144792c5c9480570f1e78bf66fb84590966c6  specs/pageintegrity.trace.v1.schema.json
+12de49ebbff482e42b15f53c09956691a47a42a6c598d8f4d2b4784f5be389a4  specs/TRACE_CONTRACT.md
+b5ad01283d723350fd461fed64a705231e9c6831c2e3efbd2553ea5006b9473d  fixtures/contract/valid-manifest.json
+c5467ebafad228de6ec99becdcb9f4b1f3a9f3a99072547920bcccdc61cc3fde  fixtures/contract/invalid-manifest.json
+da6dcc6db819806623c641ab832b458bf8ee83d61f02408f78c645c144b0f375  fixtures/contract/valid/valid-empty-page.json
+1d33af38947cbcf0a3c0d164c82403addde8c35f0c7f8c1d035f648155d5f42b  fixtures/contract/valid/valid-minimal.json
+2a642f524b8d060a934fa1ccde1cd9a69a98dce1eb1651c97b9fe06fef1ebdf0  fixtures/contract/valid/valid-scope-omitted.json
+4e839d2bd24c2a9b3b4dab87810a4599d19c82b8d8f0df500162b580d59ef61b  fixtures/contract/valid/valid-sha256-keys.json
+190a8f09984e5425a5bbffd256459d306a6bc23ce7f30b3cd0de43302436bd10  fixtures/contract/valid/valid-single-page.json
+8537f6b1389a845e53c9eafee69b6988c53b940b356746e844cb9b4586adc98d  fixtures/contract/valid/valid-unknown-snapshot.json
+1a6249266b6a59fa901b881aab3b44f929f6abf96409c9c406a8b2854ec26cb0  fixtures/contract/invalid/invalid-absolute-output-path.json
+3601606125ba17b30d6002e1e628058bac0a8aa6f3653f36ad7cc6a138da1618  fixtures/contract/invalid/invalid-bad-cursor-encoding.json
+f349354d23b047bdd4e4ac4889f0248c1b3ee503cbade90c7a2b7bb2e4d7a7eb  fixtures/contract/invalid/invalid-bad-datetime.json
+59a4c151f73d5046f0ec6d4bf74b6602b84846c7c6958898e4e57b91d1c02ea7  fixtures/contract/invalid/invalid-bad-enum-source.json
+0d54d1e1c66ef82d11d8e94fcc7df5aaa6d3d7b532ceaef9a289723cfc9452de  fixtures/contract/invalid/invalid-bad-output-format.json
+a4542d91eb795dcb6a9cbe54b5f92e69ad96818b1e07639b24e63f8b67026830  fixtures/contract/invalid/invalid-bad-record-sha.json
+65eeaa04198cd815621e5f5bef3935984252bb3b5588e8c3b45998eec0406217  fixtures/contract/invalid/invalid-bad-sha256.json
+bb1017616ab5a9359c9b32b271d0e8c173b785b2eebec5de3004697e916340e0  fixtures/contract/invalid/invalid-dotdot-output-path.json
+1bc01123e4ee4945088240a1aa8966a0e9c901d5c4bd2039cffd414b466b3b3c  fixtures/contract/invalid/invalid-duplicate-property.json
+aff934173447d4ceeb12f8744220fdbe4c2b128d735a70edf7c19b4cef26f2ee  fixtures/contract/invalid/invalid-empty-pages.json
+281441ac9531852a3ad4a03dc1929300b6155f92a922f99cfaf4abe05a1cb51a  fixtures/contract/invalid/invalid-extra-property.json
+020d2ca7239623bbea3189cab817e8401009fdf10f0b463900a1cc6c69ede49f  fixtures/contract/invalid/invalid-first-page-cursor.json
+3b06bf45f343f69a35a3a7d0b0187a78a41ca90ba87e726e5f9123bc747feae4  fixtures/contract/invalid/invalid-first-page-index.json
+358fac1475ceb282bedaf85c7aee290e73a04593591ea3426b102239b37760ad  fixtures/contract/invalid/invalid-integer-key-format.json
+12eb926cdefbec11856ca7d4a9de0da1d8e105928d36b37600c3f8f5b8d79cc2  fixtures/contract/invalid/invalid-malformed-json.json
+9932a007909fab864e773a9e3b15d3b02d22d2cae30cd4ca9b2e54f6e1b48075  fixtures/contract/invalid/invalid-missing-field.json
+386b94b64998a5c39facb814887008bfa58010dd200818ae654972ad86da4426  fixtures/contract/invalid/invalid-negative-expected-total.json
+832fef6f09f652c914e02141e6fab663a3490914633099d9dab7dc86bfa723a1  fixtures/contract/invalid/invalid-plain-url-cursor.json
+369a627ed2829df542229a6ee7db3dc3881f4b2fff8f2096f6f069e632c7b9c2  fixtures/contract/invalid/invalid-scope-sha256-null.json
+11f3565b73d957912745ee117063ea7dcd6fd1e11bbe5caf79bd7beee12c6e2c  fixtures/contract/invalid/invalid-sha256-cursor-value.json
+9221f8d1aeb2d786253f425a8ea31419ec093031034d017939f367acdf78eeb7  fixtures/contract/invalid/invalid-sha256-key-format.json
+1931af6d9a7d661459fcec85006cd8dce0e31de53bd96886e963b5507bc1364e  fixtures/contract/invalid/invalid-too-many-pages.json
+5b299fe3b852c7aeb7d0c69d8b88ec525bae452f52c2141cc7cc2e1cbc95ceb6  fixtures/contract/invalid/invalid-uppercase-sha256.json
+4728bc61f029337e7bcc324f2b23fb638e10d8444c2a1602920796f1406d9b79  fixtures/contract/invalid/invalid-uuid-key-format.json
+36ffe51a54ee5c71beb9e9eb2c06fbe823a9b2d95382a785c4a96a5d3a48a9df  fixtures/contract/invalid/invalid-wrong-schema-value.json

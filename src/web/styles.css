@@ -1,0 +1,69 @@
+/* PageIntegrity Web UI styles (P034-T011, PROJECT_BOOK §7.2).
+ * Three states are distinguished by shape + label as well as colour:
+ * COMPLETE green + ✓, INCOMPLETE red + ✕, UNPROVABLE amber + ?.
+ * No animations: the fallback keeps the core audit flow only.
+ * Light-only palette is intentional here: the tool renders reports
+ * for local audit use; contrast is checked against a white page. */
+:root {
+  --green: #1a7f37;
+  --green-bg: #dafbe1;
+  --red: #cf222e;
+  --red-bg: #ffebe9;
+  --amber: #9a6700;
+  --amber-bg: #fff8c5;
+  --ink: #1a1a1a;
+  --muted: #57606a;
+  --border: #d0d7de;
+  --surface: #f6f8fa;
+}
+* { box-sizing: border-box; }
+body { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; color: var(--ink); max-width: 960px; margin: 0 auto; padding: 0 1em 3em; line-height: 1.5; }
+.topbar { display: flex; justify-content: space-between; align-items: center; gap: 1em; padding: 1em 0 0.5em; border-bottom: 1px solid var(--border); }
+.brand { display: flex; gap: 0.75em; align-items: baseline; flex-wrap: wrap; }
+.version { color: var(--muted); font-size: 0.9em; }
+.offline-badge { background: var(--surface); border: 1px solid var(--border); border-radius: 999px; padding: 0.1em 0.7em; font-size: 0.85em; }
+.status-line { color: var(--muted); font-size: 0.9em; }
+button { cursor: pointer; }
+button:disabled { cursor: not-allowed; opacity: 0.5; }
+.inputs { display: grid; grid-template-columns: 1fr 1fr; gap: 1em; margin: 1em 0; }
+@media (max-width: 640px) { .inputs { grid-template-columns: 1fr; } }
+.drop-zone { border: 2px dashed var(--border); border-radius: 8px; padding: 1em; }
+.drop-zone.drag-over { border-color: var(--green); background: var(--green-bg); }
+.drop-zone label { display: block; margin-bottom: 0.5em; }
+.file-meta { color: var(--muted); font-size: 0.9em; overflow-wrap: anywhere; }
+.small-btn { font-size: 0.85em; }
+.audit-actions { grid-column: 1 / -1; display: flex; gap: 0.75em; }
+#audit-btn { font-size: 1.05em; padding: 0.5em 1.5em; }
+.banner { border-radius: 8px; padding: 1em 1.25em; margin: 1em 0; border: 2px solid; display: flex; gap: 0.75em; align-items: flex-start; flex-wrap: wrap; }
+.banner-icon { font-size: 1.5em; line-height: 1; font-weight: 700; }
+.banner-title { font-size: 1.25em; font-weight: 700; }
+.banner-note { flex-basis: 100%; }
+.banner-complete { background: var(--green-bg); border-color: var(--green); color: #0c4a1e; }
+.banner-incomplete { background: var(--red-bg); border-color: var(--red); color: #7a0d14; }
+.banner-unprovable { background: var(--amber-bg); border-color: var(--amber); color: #5c3d00; }
+.counts { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0.5em 1em; margin: 1em 0; }
+@media (max-width: 640px) { .counts { grid-template-columns: repeat(2, 1fr); } }
+.counts div { background: var(--surface); border: 1px solid var(--border); border-radius: 6px; padding: 0.5em 0.75em; }
+.counts dt { color: var(--muted); font-size: 0.85em; }
+.counts dd { margin: 0; font-size: 1.25em; font-weight: 700; }
+.limit-banner { background: var(--amber-bg); border: 1px solid var(--amber); border-radius: 6px; padding: 0.75em 1em; }
+.divergences { margin: 1em 0; }
+.page-list { list-style: none; padding: 0; }
+.page-item { border: 1px solid var(--border); border-radius: 6px; padding: 0.6em 0.8em; margin-bottom: 0.5em; display: flex; flex-wrap: wrap; gap: 0.4em 1.25em; align-items: baseline; }
+.page-item.has-finding { border-color: var(--red); background: var(--red-bg); }
+.page-index { font-weight: 700; }
+.page-findings { color: var(--red); font-weight: 700; }
+.cursor-null { color: var(--muted); }
+.expand-btn { font-size: 0.8em; }
+.diff-group { margin-bottom: 1em; }
+.diff-group li { margin-bottom: 0.5em; }
+.proof-list { list-style: none; padding: 0; }
+.proof-list li { border: 1px solid var(--border); border-left-width: 6px; border-radius: 6px; padding: 0.6em 0.8em; margin-bottom: 0.5em; }
+.proof-PASS { border-left-color: var(--green); }
+.proof-FAIL { border-left-color: var(--red); }
+.proof-UNKNOWN { border-left-color: var(--amber); }
+.proof-icon { font-weight: 700; margin-right: 0.4em; }
+.error-panel { border: 2px solid var(--red); background: var(--red-bg); border-radius: 8px; padding: 1em 1.25em; margin: 1em 0; }
+.report-section { border-top: 1px solid var(--border); margin-top: 1.5em; padding-top: 1em; display: flex; gap: 0.75em; align-items: center; flex-wrap: wrap; }
+.report-note { flex-basis: 100%; color: var(--muted); font-size: 0.9em; }
+code { overflow-wrap: anywhere; }

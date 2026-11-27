@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PageIntegrity — 本地页链审计</title>
+<link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <strong>PageIntegrity</strong>
+    <span class="version">0.1.0 · pageintegrity.trace/v1</span>
+    <span class="offline-badge">本地离线</span>
+  </div>
+  <button type="button" id="clear-btn" class="clear-btn">清空会话</button>
+</header>
+<p class="status-line" id="worker-status" role="status">Worker 未启动</p>
+
+<main>
+  <section class="inputs" aria-label="输入文件">
+    <div class="drop-zone" id="trace-drop">
+      <label for="trace-input"><strong>trace.json</strong> — 点击选择或拖放</label>
+      <input type="file" id="trace-input" accept=".json,application/json">
+      <p class="file-meta" id="trace-meta">未选择文件</p>
+      <button type="button" id="remove-trace" class="small-btn">删除该输入</button>
+    </div>
+    <div class="drop-zone" id="output-drop">
+      <label for="output-input"><strong>最终输出文件</strong>（JSONL / JSON_ARRAY）— 点击选择或拖放</label>
+      <input type="file" id="output-input" accept=".jsonl,.json,application/json">
+      <p class="file-meta" id="output-meta">未选择文件</p>
+      <button type="button" id="remove-output" class="small-btn">删除该输入</button>
+    </div>
+    <div class="audit-actions">
+      <button type="button" id="audit-btn" disabled>开始审计</button>
+      <button type="button" id="cancel-btn" disabled>取消</button>
+    </div>
+  </section>
+
+  <section id="summary" class="summary" hidden aria-label="审计摘要"></section>
+  <section id="error-panel" class="error-panel" hidden aria-label="输入错误"></section>
+  <section id="timeline" class="timeline" hidden aria-label="页链时间线"></section>
+  <section id="diff-panel" class="diff-panel" hidden aria-label="差异面板"></section>
+  <section id="proof-section" class="proof-section" hidden aria-label="证明条件">
+    <h2>证明条件</h2>
+    <ul id="proof-list" class="proof-list"></ul>
+  </section>
+
+  <section id="report-section" class="report-section" hidden aria-label="报告导出">
+    <h2>报告</h2>
+    <label for="redaction-select">导出脱敏：
+      <select id="redaction-select">
+        <option value="hash" selected>仅哈希（默认）</option>
+        <option value="mask">掩码</option>
+        <option value="retain">保留完整键</option>
+      </select>
+    </label>
+    <button type="button" id="download-json">下载 JSON 报告</button>
+    <button type="button" id="download-html">下载 HTML 报告</button>
+    <p class="report-note">JSON 报告本身不含原始键（仅指纹）；脱敏选项控制 HTML 报告与界面中键值的显示方式。</p>
+  </section>
+</main>
+
+<script type="module" src="./web/app.js"></script>
+</body>
+</html>
