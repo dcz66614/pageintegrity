@@ -1,0 +1,95 @@
+{
+  "caseId": "case-0560",
+  "seed": 20261127,
+  "index": 560,
+  "labels": [
+    "F09"
+  ],
+  "expectedVerdict": "INCOMPLETE",
+  "trace": {
+    "schema": "pageintegrity.trace/v1",
+    "run": {
+      "id": "s0-case-0560",
+      "startedAt": "2026-11-27T00:00:00Z",
+      "finishedAt": "2026-11-27T00:00:02Z",
+      "source": {
+        "kind": "GENERIC",
+        "label": "synthetic-s0",
+        "producer": "s0-fixture-generator",
+        "producerVersion": "1.0.0"
+      }
+    },
+    "capture": {
+      "mode": "INSTRUMENTED"
+    },
+    "scope": {
+      "sha256": "d569bfb6a13fb85201fdc9c0b585bfbf9125abccddbbd4a315fd609048f8b77c"
+    },
+    "snapshot": {
+      "kind": "SOURCE_SNAPSHOT",
+      "id": "snapshot-2026-11-27-s0",
+      "capturedAt": "2026-11-27T00:00:00Z",
+      "scopeSha256": "d569bfb6a13fb85201fdc9c0b585bfbf9125abccddbbd4a315fd609048f8b77c"
+    },
+    "key": {
+      "path": "/id",
+      "type": "STRING",
+      "encoding": "PLAIN",
+      "uniqueWithinSnapshot": true,
+      "uniquenessBasis": "SOURCE_CONSTRAINT"
+    },
+    "expectedTotal": {
+      "value": 1,
+      "basis": "SOURCE_COUNT",
+      "snapshotId": "snapshot-2026-11-27-s0",
+      "scopeSha256": "d569bfb6a13fb85201fdc9c0b585bfbf9125abccddbbd4a315fd609048f8b77c"
+    },
+    "pages": [
+      {
+        "index": 0,
+        "requestCursor": null,
+        "returnCursor": {
+          "encoding": "PLAIN",
+          "value": "page:1"
+        },
+        "hasMore": true,
+        "recordsCaptured": true,
+        "records": [
+          {
+            "key": "id-001",
+            "rowSha256": "69c9026e74767edf251c121804ca93a0460640391c56f7cc07707740ef53a35a"
+          }
+        ],
+        "pageSha256": "e47bfdf4e9b957696476661123528bb5200ace4383cb1d61b2f8602e2a8396f6"
+      },
+      {
+        "index": 1,
+        "requestCursor": {
+          "encoding": "PLAIN",
+          "value": "page:1"
+        },
+        "returnCursor": null,
+        "hasMore": true,
+        "recordsCaptured": true,
+        "records": [],
+        "pageSha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+      }
+    ],
+    "output": {
+      "path": "output.jsonl",
+      "format": "JSONL",
+      "sha256": "4b831a113df87c8d8a4c34472ecb47165365d90215367bc1fbae9e879788a30e",
+      "recordCount": 1
+    }
+  },
+  "output": {
+    "format": "JSONL",
+    "records": [
+      {
+        "id": "id-001",
+        "name": "theta",
+        "value": 937
+      }
+    ]
+  }
+}

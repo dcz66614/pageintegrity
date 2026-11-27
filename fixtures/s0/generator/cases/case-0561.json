@@ -1,0 +1,154 @@
+{
+  "caseId": "case-0561",
+  "seed": 20261127,
+  "index": 561,
+  "labels": [
+    "F10"
+  ],
+  "expectedVerdict": "INCOMPLETE",
+  "trace": {
+    "schema": "pageintegrity.trace/v1",
+    "run": {
+      "id": "s0-case-0561",
+      "startedAt": "2026-11-27T00:00:00Z",
+      "finishedAt": "2026-11-27T00:00:02Z",
+      "source": {
+        "kind": "GENERIC",
+        "label": "synthetic-s0",
+        "producer": "s0-fixture-generator",
+        "producerVersion": "1.0.0"
+      }
+    },
+    "capture": {
+      "mode": "INSTRUMENTED"
+    },
+    "scope": {
+      "sha256": "d569bfb6a13fb85201fdc9c0b585bfbf9125abccddbbd4a315fd609048f8b77c"
+    },
+    "snapshot": {
+      "kind": "SOURCE_SNAPSHOT",
+      "id": "snapshot-2026-11-27-s0",
+      "capturedAt": "2026-11-27T00:00:00Z",
+      "scopeSha256": "d569bfb6a13fb85201fdc9c0b585bfbf9125abccddbbd4a315fd609048f8b77c"
+    },
+    "key": {
+      "path": "/id",
+      "type": "STRING",
+      "encoding": "PLAIN",
+      "uniqueWithinSnapshot": true,
+      "uniquenessBasis": "SOURCE_CONSTRAINT"
+    },
+    "expectedTotal": {
+      "value": 8,
+      "basis": "SOURCE_COUNT",
+      "snapshotId": "snapshot-2026-11-27-s0",
+      "scopeSha256": "d569bfb6a13fb85201fdc9c0b585bfbf9125abccddbbd4a315fd609048f8b77c"
+    },
+    "pages": [
+      {
+        "index": 0,
+        "requestCursor": null,
+        "returnCursor": {
+          "encoding": "PLAIN",
+          "value": "page:1"
+        },
+        "hasMore": true,
+        "recordsCaptured": true,
+        "records": [
+          {
+            "key": "id-001",
+            "rowSha256": "827baf1c6dc4904814c14380ae2f2410f9aa588371e2d6035030d45b8f2c618d"
+          },
+          {
+            "key": "id-002",
+            "rowSha256": "79377eee0a29d110f10450bd4c2f3cad2f6faf4b3b06f66b77695c260169f051"
+          },
+          {
+            "key": "id-003",
+            "rowSha256": "c5c3787ca8feebdd48c9102c0e529e47ca6822c88a15242da94316e55de5770f"
+          },
+          {
+            "key": "id-004",
+            "rowSha256": "b11341a67b21cea700504b2aa99e4c1953c72ec35135ea641d3109bcece362c2"
+          }
+        ],
+        "pageSha256": "f2ba4736a13a666b958b2da44edc7c19abcb7d01cb64a730efd7b910a832eb64"
+      },
+      {
+        "index": 1,
+        "requestCursor": {
+          "encoding": "PLAIN",
+          "value": "page:1"
+        },
+        "returnCursor": null,
+        "hasMore": false,
+        "recordsCaptured": true,
+        "records": [
+          {
+            "key": "id-005",
+            "rowSha256": "e107685dad1eb4789141f3e86be51cd37992294bd567552030ad05e130bcd243"
+          },
+          {
+            "key": "id-006",
+            "rowSha256": "b6c6bd851306e5175f726f084608e3be646dd5b4d71f50588c27e8e8b6b5e581"
+          },
+          {
+            "key": "id-007",
+            "rowSha256": "b1e5484965bd9a8e2e3c0d7124b8ac9f2e41206d5a0a8571055a49aa76f6a8ee"
+          },
+          {
+            "key": "id-008",
+            "rowSha256": "23fc087c896992da8b3d10cf1f9c84d3c86649c90d82bac53a4a475a16b2a91a"
+          }
+        ],
+        "pageSha256": "c0a97500489c7fa822178784b6a6b7fff7c925133677f191d9d32731e2e2ee60"
+      }
+    ],
+    "output": {
+      "path": "output.jsonl",
+      "format": "JSONL",
+      "sha256": "8f33e9febd068ba892b980b0b0169b6406da3a0e816f45d0e31c946d58ff18eb",
+      "recordCount": 7
+    }
+  },
+  "output": {
+    "format": "JSONL",
+    "records": [
+      {
+        "id": "id-001",
+        "name": "zeta",
+        "value": 86
+      },
+      {
+        "id": "id-003",
+        "name": "theta",
+        "value": 8
+      },
+      {
+        "id": "id-004",
+        "name": "eta",
+        "value": 369
+      },
+      {
+        "id": "id-005",
+        "name": "epsilon",
+        "value": 217
+      },
+      {
+        "id": "id-006",
+        "name": "eta",
+        "value": 395
+      },
+      {
+        "id": "id-007",
+        "name": "beta",
+        "value": 568
+      },
+      {
+        "id": "id-008",
+        "name": "zeta",
+        "value": 780
+      }
+    ]
+  }
+}

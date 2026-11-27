@@ -1,0 +1,93 @@
+{
+  "caseId": "case-0657",
+  "seed": 20261127,
+  "index": 657,
+  "labels": [
+    "F10"
+  ],
+  "expectedVerdict": "INCOMPLETE",
+  "trace": {
+    "schema": "pageintegrity.trace/v1",
+    "run": {
+      "id": "s0-case-0657",
+      "startedAt": "2026-11-27T00:00:00Z",
+      "finishedAt": "2026-11-27T00:00:02Z",
+      "source": {
+        "kind": "GENERIC",
+        "label": "synthetic-s0",
+        "producer": "s0-fixture-generator",
+        "producerVersion": "1.0.0"
+      }
+    },
+    "capture": {
+      "mode": "INSTRUMENTED"
+    },
+    "scope": {
+      "sha256": "d569bfb6a13fb85201fdc9c0b585bfbf9125abccddbbd4a315fd609048f8b77c"
+    },
+    "snapshot": {
+      "kind": "SOURCE_SNAPSHOT",
+      "id": "snapshot-2026-11-27-s0",
+      "capturedAt": "2026-11-27T00:00:00Z",
+      "scopeSha256": "d569bfb6a13fb85201fdc9c0b585bfbf9125abccddbbd4a315fd609048f8b77c"
+    },
+    "key": {
+      "path": "/id",
+      "type": "STRING",
+      "encoding": "PLAIN",
+      "uniqueWithinSnapshot": true,
+      "uniquenessBasis": "SOURCE_CONSTRAINT"
+    },
+    "expectedTotal": {
+      "value": 3,
+      "basis": "SOURCE_COUNT",
+      "snapshotId": "snapshot-2026-11-27-s0",
+      "scopeSha256": "d569bfb6a13fb85201fdc9c0b585bfbf9125abccddbbd4a315fd609048f8b77c"
+    },
+    "pages": [
+      {
+        "index": 0,
+        "requestCursor": null,
+        "returnCursor": null,
+        "hasMore": false,
+        "recordsCaptured": true,
+        "records": [
+          {
+            "key": "id-001",
+            "rowSha256": "00995c83ed1f6bc1d9cdf960abb455e3716ea660aa0af6d4b25c5c5c10c9670b"
+          },
+          {
+            "key": "id-002",
+            "rowSha256": "d645dce3e7fad0dbc83ff2b6a7e51b8af8de6d12437b34ecc350088ce4dd8b3b"
+          },
+          {
+            "key": "id-003",
+            "rowSha256": "ecc30881d97b82201b8bc7200911476d5c1e62dc458be9a4215dfa6785a13f18"
+          }
+        ],
+        "pageSha256": "b1a4855a9c4c6fd694746bb79a4f176fc59134eea4754f20e32e21162bbee22e"
+      }
+    ],
+    "output": {
+      "path": "output.jsonl",
+      "format": "JSONL",
+      "sha256": "9f27977090c41faab559b92852e307a5f1f6932d7bb2d9b81f00996d5098ba18",
+      "recordCount": 2
+    }
+  },
+  "output": {
+    "format": "JSONL",
+    "records": [
+      {
+        "id": "id-001",
+        "name": "eta",
+        "value": 743
+      },
+      {
+        "id": "id-003",
+        "name": "eta",
+        "value": 731
+      }
+    ]
+  }
+}
