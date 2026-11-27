@@ -1,0 +1,2045 @@
+{
+  "spdxVersion": "SPDX-2.3",
+  "dataLicense": "CC0-1.0",
+  "SPDXID": "SPDXRef-DOCUMENT",
+  "name": "pageintegrity-0.1.0",
+  "documentNamespace": "https://pageintegrity.local/sbom/pageintegrity-0.1.0",
+  "creationInfo": {
+    "created": "2026-11-27T12:08:25Z",
+    "creators": [
+      "Tool: pageintegrity-release-generator (scripts/generate_release_files.mjs)"
+    ],
+    "comment": "Generated from pnpm-lock.yaml + the installed node_modules/.pnpm tree. Licences are read from each installed package.json, never assumed. All 106 packages are devDependencies; the seven marked Runtime are the only ones the shipped engines load."
+  },
+  "documentDescribes": [
+    "SPDXRef-Package-pageintegrity"
+  ],
+  "packages": [
+    {
+      "SPDXID": "SPDXRef-Package-pageintegrity",
+      "name": "pageintegrity",
+      "versionInfo": "0.1.0",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "copyrightText": "NOASSERTION",
+      "supplier": "NOASSERTION",
+      "comment": "First-party source of this release; file list and hashes: release/SOURCE_MANIFEST.csv."
+    },
+    {
+      "SPDXID": "SPDXRef-Package--cacheable-memory-2.2.0",
+      "name": "@cacheable/memory",
+      "versionInfo": "2.2.0",
+      "downloadLocation": "git+https://github.com/jaredwray/cacheable.git",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "copyrightText": "NOASSERTION",
+      "supplier": "NOASSERTION",
+      "comment": "Build/test-only: not loaded by the shipped CLI or Web UI.",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/@cacheable/memory@2.2.0"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package--cacheable-utils-2.5.0",
+      "name": "@cacheable/utils",
+      "versionInfo": "2.5.0",
+      "downloadLocation": "git+https://github.com/jaredwray/cacheable.git",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "copyrightText": "NOASSERTION",
+      "supplier": "NOASSERTION",
+      "comment": "Build/test-only: not loaded by the shipped CLI or Web UI.",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/@cacheable/utils@2.5.0"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package--eslint-community-eslint-utils-4.10.1",
+      "name": "@eslint-community/eslint-utils",
+      "versionInfo": "4.10.1",
+      "downloadLocation": "https://github.com/eslint-community/eslint-utils",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "copyrightText": "NOASSERTION",
+      "supplier": "NOASSERTION",
+      "comment": "Build/test-only: not loaded by the shipped CLI or Web UI.",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/@eslint-community/eslint-utils@4.10.1"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package--eslint-community-regexpp-4.12.3",
+      "name": "@eslint-community/regexpp",
+      "versionInfo": "4.12.3",
+      "downloadLocation": "https://github.com/eslint-community/regexpp",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "copyrightText": "NOASSERTION",
+      "supplier": "NOASSERTION",
+      "comment": "Build/test-only: not loaded by the shipped CLI or Web UI.",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/@eslint-community/regexpp@4.12.3"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package--eslint-config-array-0.23.6",
+      "name": "@eslint/config-array",
+      "versionInfo": "0.23.6",
+      "downloadLocation": "git+https://github.com/eslint/rewrite.git",
+      "filesAnalyzed": false,
+      "licenseConcluded": "Apache-2.0",
+      "licenseDeclared": "Apache-2.0",
+      "copyrightText": "NOASSERTION",
+      "supplier": "NOASSERTION",
+      "comment": "Build/test-only: not loaded by the shipped CLI or Web UI.",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/@eslint/config-array@0.23.6"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package--eslint-config-helpers-0.7.0",
+      "name": "@eslint/config-helpers",
+      "versionInfo": "0.7.0",
+      "downloadLocation": "git+https://github.com/eslint/rewrite.git",
+      "filesAnalyzed": false,
+      "licenseConcluded": "Apache-2.0",
+      "licenseDeclared": "Apache-2.0",
+      "copyrightText": "NOASSERTION",
+      "supplier": "NOASSERTION",
+      "comment": "Build/test-only: not loaded by the shipped CLI or Web UI.",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/@eslint/config-helpers@0.7.0"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package--eslint-core-1.2.1",
+      "name": "@eslint/core",
+      "versionInfo": "1.2.1",
+      "downloadLocation": "git+https://github.com/eslint/rewrite.git",
+      "filesAnalyzed": false,
+      "licenseConcluded": "Apache-2.0",
+      "licenseDeclared": "Apache-2.0",
+      "copyrightText": "NOASSERTION",
+      "supplier": "NOASSERTION",
+      "comment": "Build/test-only: not loaded by the shipped CLI or Web UI.",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/@eslint/core@1.2.1"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package--eslint-js-10.0.1",
+      "name": "@eslint/js",
+      "versionInfo": "10.0.1",
+      "downloadLocation": "https://github.com/eslint/eslint.git",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "copyrightText": "NOASSERTION",
+      "supplier": "NOASSERTION",
+      "comment": "Build/test-only: not loaded by the shipped CLI or Web UI.",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/@eslint/js@10.0.1"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package--eslint-object-schema-3.0.5",
+      "name": "@eslint/object-schema",
+      "versionInfo": "3.0.5",
+      "downloadLocation": "git+https://github.com/eslint/rewrite.git",
+      "filesAnalyzed": false,
+      "licenseConcluded": "Apache-2.0",
+      "licenseDeclared": "Apache-2.0",
+      "copyrightText": "NOASSERTION",
+      "supplier": "NOASSERTION",
+      "comment": "Build/test-only: not loaded by the shipped CLI or Web UI.",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/@eslint/object-schema@3.0.5"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package--eslint-plugin-kit-0.7.3",
+      "name": "@eslint/plugin-kit",
+      "versionInfo": "0.7.3",
+      "downloadLocation": "git+https://github.com/eslint/rewrite.git",
+      "filesAnalyzed": false,
+      "licenseConcluded": "Apache-2.0",
+      "licenseDeclared": "Apache-2.0",
+      "copyrightText": "NOASSERTION",
+      "supplier": "NOASSERTION",
+      "comment": "Build/test-only: not loaded by the shipped CLI or Web UI.",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/@eslint/plugin-kit@0.7.3"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package--humanfs-core-0.19.2",
+      "name": "@humanfs/core",
+      "versionInfo": "0.19.2",
+      "downloadLocation": "git+https://github.com/humanwhocodes/humanfs.git",
+      "filesAnalyzed": false,
+      "licenseConcluded": "Apache-2.0",
+      "licenseDeclared": "Apache-2.0",
+      "copyrightText": "NOASSERTION",
+      "supplier": "NOASSERTION",
+      "comment": "Build/test-only: not loaded by the shipped CLI or Web UI.",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/@humanfs/core@0.19.2"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package--humanfs-node-0.16.8",
+      "name": "@humanfs/node",
+      "versionInfo": "0.16.8",
+      "downloadLocation": "git+https://github.com/humanwhocodes/humanfs.git",
+      "filesAnalyzed": false,
+      "licenseConcluded": "Apache-2.0",
+      "licenseDeclared": "Apache-2.0",
+      "copyrightText": "NOASSERTION",
+      "supplier": "NOASSERTION",
+      "comment": "Build/test-only: not loaded by the shipped CLI or Web UI.",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/@humanfs/node@0.16.8"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package--humanfs-types-0.15.0",
+      "name": "@humanfs/types",
+      "versionInfo": "0.15.0",
+      "downloadLocation": "git+https://github.com/humanwhocodes/humanfs.git",
+      "filesAnalyzed": false,
+      "licenseConcluded": "Apache-2.0",
+      "licenseDeclared": "Apache-2.0",
+      "copyrightText": "NOASSERTION",
+      "supplier": "NOASSERTION",
+      "comment": "Build/test-only: not loaded by the shipped CLI or Web UI.",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/@humanfs/types@0.15.0"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package--humanwhocodes-module-importer-1.0.1",
+      "name": "@humanwhocodes/module-importer",
+      "versionInfo": "1.0.1",
+      "downloadLocation": "git+https://github.com/humanwhocodes/module-importer.git",
+      "filesAnalyzed": false,
+      "licenseConcluded": "Apache-2.0",
+      "licenseDeclared": "Apache-2.0",
+      "copyrightText": "NOASSERTION",
+      "supplier": "NOASSERTION",
+      "comment": "Build/test-only: not loaded by the shipped CLI or Web UI.",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/@humanwhocodes/module-importer@1.0.1"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package--humanwhocodes-retry-0.4.3",
+      "name": "@humanwhocodes/retry",
+      "versionInfo": "0.4.3",
+      "downloadLocation": "git+https://github.com/humanwhocodes/retry.git",
+      "filesAnalyzed": false,
+      "licenseConcluded": "Apache-2.0",
+      "licenseDeclared": "Apache-2.0",
+      "copyrightText": "NOASSERTION",
+      "supplier": "NOASSERTION",
+      "comment": "Build/test-only: not loaded by the shipped CLI or Web UI.",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/@humanwhocodes/retry@0.4.3"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package--isaacs-nonrecursive-glob-match-1.1.0",
+      "name": "@isaacs/nonrecursive-glob-match",
+      "versionInfo": "1.1.0",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BlueOak-1.0.0",
+      "licenseDeclared": "BlueOak-1.0.0",
+      "copyrightText": "NOASSERTION",
+      "supplier": "NOASSERTION",
+      "comment": "Build/test-only: not loaded by the shipped CLI or Web UI.",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/@isaacs/nonrecursive-glob-match@1.1.0"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package--keyv-bigmap-1.3.1",
+      "name": "@keyv/bigmap",
+      "versionInfo": "1.3.1",
+      "downloadLocation": "git+https://github.com/jaredwray/keyv.git",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "copyrightText": "NOASSERTION",
+      "supplier": "NOASSERTION",
+      "comment": "Build/test-only: not loaded by the shipped CLI or Web UI.",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/@keyv/bigmap@1.3.1"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package--keyv-serialize-1.1.1",
+      "name": "@keyv/serialize",
+      "versionInfo": "1.1.1",
+      "downloadLocation": "git+https://github.com/jaredwray/keyv.git",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "copyrightText": "NOASSERTION",
+      "supplier": "NOASSERTION",
+      "comment": "Build/test-only: not loaded by the shipped CLI or Web UI.",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/@keyv/serialize@1.1.1"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package--types-esrecurse-4.3.1",
+      "name": "@types/esrecurse",
+      "versionInfo": "4.3.1",
+      "downloadLocation": "https://github.com/DefinitelyTyped/DefinitelyTyped.git",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "copyrightText": "NOASSERTION",
+      "supplier": "NOASSERTION",
+      "comment": "Build/test-only: not loaded by the shipped CLI or Web UI.",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/@types/esrecurse@4.3.1"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package--types-estree-1.0.11",
+      "name": "@types/estree",
+      "versionInfo": "1.0.11",
+      "downloadLocation": "https://github.com/DefinitelyTyped/DefinitelyTyped.git",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "copyrightText": "NOASSERTION",
+      "supplier": "NOASSERTION",
+      "comment": "Build/test-only: not loaded by the shipped CLI or Web UI.",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/@types/estree@1.0.11"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package--types-json-schema-7.0.15",
+      "name": "@types/json-schema",
+      "versionInfo": "7.0.15",
+      "downloadLocation": "https://github.com/DefinitelyTyped/DefinitelyTyped.git",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "copyrightText": "NOASSERTION",
+      "supplier": "NOASSERTION",
+      "comment": "Build/test-only: not loaded by the shipped CLI or Web UI.",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/@types/json-schema@7.0.15"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package--types-node-26.6.11",
+      "name": "@types/node",
+      "versionInfo": "26.6.11",
+      "downloadLocation": "https://github.com/DefinitelyTyped/DefinitelyTyped.git",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "copyrightText": "NOASSERTION",
+      "supplier": "NOASSERTION",
+      "comment": "Build/test-only: not loaded by the shipped CLI or Web UI.",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/@types/node@26.6.11"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package--typescript-eslint-eslint-plugin-8.74.0",
+      "name": "@typescript-eslint/eslint-plugin",
+      "versionInfo": "8.74.0",
+      "downloadLocation": "https://github.com/typescript-eslint/typescript-eslint.git",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "copyrightText": "NOASSERTION",
+      "supplier": "NOASSERTION",
+      "comment": "Build/test-only: not loaded by the shipped CLI or Web UI.",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/@typescript-eslint/eslint-plugin@8.74.0"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package--typescript-eslint-parser-8.74.0",
+      "name": "@typescript-eslint/parser",
+      "versionInfo": "8.74.0",
+      "downloadLocation": "https://github.com/typescript-eslint/typescript-eslint.git",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "copyrightText": "NOASSERTION",
+      "supplier": "NOASSERTION",
+      "comment": "Build/test-only: not loaded by the shipped CLI or Web UI.",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/@typescript-eslint/parser@8.74.0"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package--typescript-eslint-project-service-8.74.0",
+      "name": "@typescript-eslint/project-service",
+      "versionInfo": "8.74.0",
+      "downloadLocation": "https://github.com/typescript-eslint/typescript-eslint.git",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "copyrightText": "NOASSERTION",
+      "supplier": "NOASSERTION",
+      "comment": "Build/test-only: not loaded by the shipped CLI or Web UI.",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/@typescript-eslint/project-service@8.74.0"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package--typescript-eslint-scope-manager-8.74.0",
+      "name": "@typescript-eslint/scope-manager",
+      "versionInfo": "8.74.0",
+      "downloadLocation": "https://github.com/typescript-eslint/typescript-eslint.git",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "copyrightText": "NOASSERTION",
+      "supplier": "NOASSERTION",
+      "comment": "Build/test-only: not loaded by the shipped CLI or Web UI.",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/@typescript-eslint/scope-manager@8.74.0"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package--typescript-eslint-tsconfig-utils-8.74.0",
+      "name": "@typescript-eslint/tsconfig-utils",
+      "versionInfo": "8.74.0",
+      "downloadLocation": "https://github.com/typescript-eslint/typescript-eslint.git",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "copyrightText": "NOASSERTION",
+      "supplier": "NOASSERTION",
+      "comment": "Build/test-only: not loaded by the shipped CLI or Web UI.",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/@typescript-eslint/tsconfig-utils@8.74.0"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package--typescript-eslint-type-utils-8.74.0",
+      "name": "@typescript-eslint/type-utils",
+      "versionInfo": "8.74.0",
+      "downloadLocation": "https://github.com/typescript-eslint/typescript-eslint.git",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "copyrightText": "NOASSERTION",
+      "supplier": "NOASSERTION",
+      "comment": "Build/test-only: not loaded by the shipped CLI or Web UI.",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/@typescript-eslint/type-utils@8.74.0"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package--typescript-eslint-types-8.74.0",
+      "name": "@typescript-eslint/types",
+      "versionInfo": "8.74.0",
+      "downloadLocation": "https://github.com/typescript-eslint/typescript-eslint.git",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "copyrightText": "NOASSERTION",
+      "supplier": "NOASSERTION",
+      "comment": "Build/test-only: not loaded by the shipped CLI or Web UI.",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/@typescript-eslint/types@8.74.0"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package--typescript-eslint-typescript-estree-8.74.0",
+      "name": "@typescript-eslint/typescript-estree",
+      "versionInfo": "8.74.0",
+      "downloadLocation": "https://github.com/typescript-eslint/typescript-eslint.git",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "copyrightText": "NOASSERTION",
+      "supplier": "NOASSERTION",
+      "comment": "Build/test-only: not loaded by the shipped CLI or Web UI.",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/@typescript-eslint/typescript-estree@8.74.0"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package--typescript-eslint-utils-8.74.0",
+      "name": "@typescript-eslint/utils",
+      "versionInfo": "8.74.0",
+      "downloadLocation": "https://github.com/typescript-eslint/typescript-eslint.git",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "copyrightText": "NOASSERTION",
+      "supplier": "NOASSERTION",
+      "comment": "Build/test-only: not loaded by the shipped CLI or Web UI.",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/@typescript-eslint/utils@8.74.0"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package--typescript-eslint-visitor-keys-8.74.0",
+      "name": "@typescript-eslint/visitor-keys",
+      "versionInfo": "8.74.0",
+      "downloadLocation": "https://github.com/typescript-eslint/typescript-eslint.git",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "copyrightText": "NOASSERTION",
+      "supplier": "NOASSERTION",
+      "comment": "Build/test-only: not loaded by the shipped CLI or Web UI.",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/@typescript-eslint/visitor-keys@8.74.0"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-acorn-jsx-5.3.2",
+      "name": "acorn-jsx",
+      "versionInfo": "5.3.2",
+      "downloadLocation": "https://github.com/acornjs/acorn-jsx",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "copyrightText": "NOASSERTION",
+      "supplier": "NOASSERTION",
+      "comment": "Build/test-only: not loaded by the shipped CLI or Web UI.",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/acorn-jsx@5.3.2"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-acorn-8.19.0",
+      "name": "acorn",
+      "versionInfo": "8.19.0",
+      "downloadLocation": "git+https://github.com/acornjs/acorn.git",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "copyrightText": "NOASSERTION",
+      "supplier": "NOASSERTION",
+      "comment": "Build/test-only: not loaded by the shipped CLI or Web UI.",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/acorn@8.19.0"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-ajv-formats-3.0.1",
+      "name": "ajv-formats",
+      "versionInfo": "3.0.1",
+      "downloadLocation": "git+https://github.com/ajv-validator/ajv-formats.git",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "copyrightText": "NOASSERTION",
+      "supplier": "NOASSERTION",
+      "comment": "Runtime: loaded by the shipped CLI and vendored into the Web UI bundle (dist-web/vendor/).",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/ajv-formats@3.0.1"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-ajv-6.15.0",
+      "name": "ajv",
+      "versionInfo": "6.15.0",
+      "downloadLocation": "https://github.com/ajv-validator/ajv.git",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "copyrightText": "NOASSERTION",
+      "supplier": "NOASSERTION",
+      "comment": "Build/test-only: not loaded by the shipped CLI or Web UI.",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/ajv@6.15.0"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-ajv-8.20.0",
+      "name": "ajv",
+      "versionInfo": "8.20.0",
+      "downloadLocation": "ajv-validator/ajv",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "copyrightText": "NOASSERTION",
+      "supplier": "NOASSERTION",
+      "comment": "Runtime: loaded by the shipped CLI and vendored into the Web UI bundle (dist-web/vendor/).",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/ajv@8.20.0"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-balanced-match-4.0.4",
+      "name": "balanced-match",
+      "versionInfo": "4.0.4",
+      "downloadLocation": "git://github.com/juliangruber/balanced-match.git",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "copyrightText": "NOASSERTION",
+      "supplier": "NOASSERTION",
+      "comment": "Build/test-only: not loaded by the shipped CLI or Web UI.",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/balanced-match@4.0.4"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-brace-expansion-5.1.0",
+      "name": "brace-expansion",
+      "versionInfo": "5.1.0",
+      "downloadLocation": "git+https://github.com/juliangruber/brace-expansion.git",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "copyrightText": "NOASSERTION",
+      "supplier": "NOASSERTION",
+      "comment": "Build/test-only: not loaded by the shipped CLI or Web UI.",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/brace-expansion@5.1.0"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-cacheable-2.5.0",
+      "name": "cacheable",
+      "versionInfo": "2.5.0",
+      "downloadLocation": "git+https://github.com/jaredwray/cacheable.git",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "copyrightText": "NOASSERTION",
+      "supplier": "NOASSERTION",
+      "comment": "Build/test-only: not loaded by the shipped CLI or Web UI.",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/cacheable@2.5.0"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-canonicalize-5.1.0",
+      "name": "canonicalize",
+      "versionInfo": "5.1.0",
+      "downloadLocation": "git+https://github.com/erdtman/canonicalize.git",
+      "filesAnalyzed": false,
+      "licenseConcluded": "Apache-2.0",
+      "licenseDeclared": "Apache-2.0",
+      "copyrightText": "NOASSERTION",
+      "supplier": "NOASSERTION",
+      "comment": "Runtime: loaded by the shipped CLI and vendored into the Web UI bundle (dist-web/vendor/).",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/canonicalize@5.1.0"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-cross-spawn-7.0.6",
+      "name": "cross-spawn",
+      "versionInfo": "7.0.6",
+      "downloadLocation": "git@github.com:moxystudio/node-cross-spawn.git",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "copyrightText": "NOASSERTION",
+      "supplier": "NOASSERTION",
+      "comment": "Build/test-only: not loaded by the shipped CLI or Web UI.",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/cross-spawn@7.0.6"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-debug-4.4.3",
+      "name": "debug",
+      "versionInfo": "4.4.3",
+      "downloadLocation": "git://github.com/debug-js/debug.git",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "copyrightText": "NOASSERTION",
+      "supplier": "NOASSERTION",
+      "comment": "Build/test-only: not loaded by the shipped CLI or Web UI.",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/debug@4.4.3"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-deep-is-0.1.4",
+      "name": "deep-is",
+      "versionInfo": "0.1.4",
+      "downloadLocation": "http://github.com/thlorenz/deep-is.git",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "copyrightText": "NOASSERTION",
+      "supplier": "NOASSERTION",
+      "comment": "Build/test-only: not loaded by the shipped CLI or Web UI.",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/deep-is@0.1.4"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-escape-string-regexp-4.0.0",
+      "name": "escape-string-regexp",
+      "versionInfo": "4.0.0",
+      "downloadLocation": "sindresorhus/escape-string-regexp",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "copyrightText": "NOASSERTION",
+      "supplier": "NOASSERTION",
+      "comment": "Build/test-only: not loaded by the shipped CLI or Web UI.",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/escape-string-regexp@4.0.0"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-eslint-scope-9.1.2",
+      "name": "eslint-scope",
+      "versionInfo": "9.1.2",
+      "downloadLocation": "https://github.com/eslint/js.git",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-2-Clause",
+      "licenseDeclared": "BSD-2-Clause",
+      "copyrightText": "NOASSERTION",
+      "supplier": "NOASSERTION",
+      "comment": "Build/test-only: not loaded by the shipped CLI or Web UI.",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/eslint-scope@9.1.2"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-eslint-visitor-keys-3.4.3",
+      "name": "eslint-visitor-keys",
+      "versionInfo": "3.4.3",
+      "downloadLocation": "eslint/eslint-visitor-keys",
+      "filesAnalyzed": false,
+      "licenseConcluded": "Apache-2.0",
+      "licenseDeclared": "Apache-2.0",
+      "copyrightText": "NOASSERTION",
+      "supplier": "NOASSERTION",
+      "comment": "Build/test-only: not loaded by the shipped CLI or Web UI.",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/eslint-visitor-keys@3.4.3"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-eslint-visitor-keys-5.0.1",
+      "name": "eslint-visitor-keys",
+      "versionInfo": "5.0.1",
+      "downloadLocation": "https://github.com/eslint/js.git",
+      "filesAnalyzed": false,
+      "licenseConcluded": "Apache-2.0",
+      "licenseDeclared": "Apache-2.0",
+      "copyrightText": "NOASSERTION",
+      "supplier": "NOASSERTION",
+      "comment": "Build/test-only: not loaded by the shipped CLI or Web UI.",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/eslint-visitor-keys@5.0.1"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-eslint-10.15.0",
+      "name": "eslint",
+      "versionInfo": "10.15.0",
+      "downloadLocation": "eslint/eslint",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "copyrightText": "NOASSERTION",
+      "supplier": "NOASSERTION",
+      "comment": "Build/test-only: not loaded by the shipped CLI or Web UI.",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/eslint@10.15.0"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-espree-11.2.0",
+      "name": "espree",
+      "versionInfo": "11.2.0",
+      "downloadLocation": "https://github.com/eslint/js.git",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-2-Clause",
+      "licenseDeclared": "BSD-2-Clause",
+      "copyrightText": "NOASSERTION",
+      "supplier": "NOASSERTION",
+      "comment": "Build/test-only: not loaded by the shipped CLI or Web UI.",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/espree@11.2.0"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-esquery-1.7.0",
+      "name": "esquery",
+      "versionInfo": "1.7.0",
+      "downloadLocation": "https://github.com/estools/esquery.git",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION",
+      "supplier": "NOASSERTION",
+      "comment": "Build/test-only: not loaded by the shipped CLI or Web UI.",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/esquery@1.7.0"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-esrecurse-4.3.0",
+      "name": "esrecurse",
+      "versionInfo": "4.3.0",
+      "downloadLocation": "https://github.com/estools/esrecurse.git",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-2-Clause",
+      "licenseDeclared": "BSD-2-Clause",
+      "copyrightText": "NOASSERTION",
+      "supplier": "NOASSERTION",
+      "comment": "Build/test-only: not loaded by the shipped CLI or Web UI.",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/esrecurse@4.3.0"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-estraverse-5.3.0",
+      "name": "estraverse",
+      "versionInfo": "5.3.0",
+      "downloadLocation": "http://github.com/estools/estraverse.git",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-2-Clause",
+      "licenseDeclared": "BSD-2-Clause",
+      "copyrightText": "NOASSERTION",
+      "supplier": "NOASSERTION",
+      "comment": "Build/test-only: not loaded by the shipped CLI or Web UI.",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/estraverse@5.3.0"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-esutils-2.0.3",
+      "name": "esutils",
+      "versionInfo": "2.0.3",
+      "downloadLocation": "http://github.com/estools/esutils.git",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-2-Clause",
+      "licenseDeclared": "BSD-2-Clause",
+      "copyrightText": "NOASSERTION",
+      "supplier": "NOASSERTION",
+      "comment": "Build/test-only: not loaded by the shipped CLI or Web UI.",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/esutils@2.0.3"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-fast-deep-equal-3.1.3",
+      "name": "fast-deep-equal",
+      "versionInfo": "3.1.3",
+      "downloadLocation": "git+https://github.com/epoberezkin/fast-deep-equal.git",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "copyrightText": "NOASSERTION",
+      "supplier": "NOASSERTION",
+      "comment": "Runtime: loaded by the shipped CLI and vendored into the Web UI bundle (dist-web/vendor/).",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/fast-deep-equal@3.1.3"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-fast-json-stable-stringify-2.1.0",
+      "name": "fast-json-stable-stringify",
+      "versionInfo": "2.1.0",
+      "downloadLocation": "git://github.com/epoberezkin/fast-json-stable-stringify.git",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "copyrightText": "NOASSERTION",
+      "supplier": "NOASSERTION",
+      "comment": "Build/test-only: not loaded by the shipped CLI or Web UI.",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/fast-json-stable-stringify@2.1.0"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-fast-levenshtein-2.0.6",
+      "name": "fast-levenshtein",
+      "versionInfo": "2.0.6",
+      "downloadLocation": "https://github.com/hiddentao/fast-levenshtein.git",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "copyrightText": "NOASSERTION",
+      "supplier": "NOASSERTION",
+      "comment": "Build/test-only: not loaded by the shipped CLI or Web UI.",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/fast-levenshtein@2.0.6"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-fast-uri-3.1.9",
+      "name": "fast-uri",
+      "versionInfo": "3.1.9",
+      "downloadLocation": "git+https://github.com/fastify/fast-uri.git",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION",
+      "supplier": "NOASSERTION",
+      "comment": "Runtime: loaded by the shipped CLI and vendored into the Web UI bundle (dist-web/vendor/).",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/fast-uri@3.1.9"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-fdir-6.5.0",
+      "name": "fdir",
+      "versionInfo": "6.5.0",
+      "downloadLocation": "git+https://github.com/thecodrr/fdir.git",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "copyrightText": "NOASSERTION",
+      "supplier": "NOASSERTION",
+      "comment": "Build/test-only: not loaded by the shipped CLI or Web UI.",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/fdir@6.5.0"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-file-entry-cache-11.1.5",
+      "name": "file-entry-cache",
+      "versionInfo": "11.1.5",
+      "downloadLocation": "git+https://github.com/jaredwray/cacheable.git",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "copyrightText": "NOASSERTION",
+      "supplier": "NOASSERTION",
+      "comment": "Build/test-only: not loaded by the shipped CLI or Web UI.",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/file-entry-cache@11.1.5"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-find-up-5.0.0",
+      "name": "find-up",
+      "versionInfo": "5.0.0",
+      "downloadLocation": "sindresorhus/find-up",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "copyrightText": "NOASSERTION",
+      "supplier": "NOASSERTION",
+      "comment": "Build/test-only: not loaded by the shipped CLI or Web UI.",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/find-up@5.0.0"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-flat-cache-6.1.23",
+      "name": "flat-cache",
+      "versionInfo": "6.1.23",
+      "downloadLocation": "git+https://github.com/jaredwray/cacheable.git",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "copyrightText": "NOASSERTION",
+      "supplier": "NOASSERTION",
+      "comment": "Build/test-only: not loaded by the shipped CLI or Web UI.",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/flat-cache@6.1.23"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-flatted-3.4.4",
+      "name": "flatted",
+      "versionInfo": "3.4.4",
+      "downloadLocation": "git+https://github.com/WebReflection/flatted.git",
+      "filesAnalyzed": false,
+      "licenseConcluded": "ISC",
+      "licenseDeclared": "ISC",
+      "copyrightText": "NOASSERTION",
+      "supplier": "NOASSERTION",
+      "comment": "Build/test-only: not loaded by the shipped CLI or Web UI.",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/flatted@3.4.4"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-glob-parent-6.0.2",
+      "name": "glob-parent",
+      "versionInfo": "6.0.2",
+      "downloadLocation": "gulpjs/glob-parent",
+      "filesAnalyzed": false,
+      "licenseConcluded": "ISC",
+      "licenseDeclared": "ISC",
+      "copyrightText": "NOASSERTION",
+      "supplier": "NOASSERTION",
+      "comment": "Build/test-only: not loaded by the shipped CLI or Web UI.",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/glob-parent@6.0.2"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-globals-17.14.0",
+      "name": "globals",
+      "versionInfo": "17.14.0",
+      "downloadLocation": "sindresorhus/globals",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "copyrightText": "NOASSERTION",
+      "supplier": "NOASSERTION",
+      "comment": "Build/test-only: not loaded by the shipped CLI or Web UI.",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/globals@17.14.0"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-hashery-1.5.1",
+      "name": "hashery",
+      "versionInfo": "1.5.1",
+      "downloadLocation": "https://github.com/jaredwray/hashery.git",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "copyrightText": "NOASSERTION",
+      "supplier": "NOASSERTION",
+      "comment": "Build/test-only: not loaded by the shipped CLI or Web UI.",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/hashery@1.5.1"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-hookified-1.15.1",
+      "name": "hookified",
+      "versionInfo": "1.15.1",
+      "downloadLocation": "git+https://github.com/jaredwray/hookified.git",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "copyrightText": "NOASSERTION",
+      "supplier": "NOASSERTION",
+      "comment": "Build/test-only: not loaded by the shipped CLI or Web UI.",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/hookified@1.15.1"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-hookified-2.2.0",
+      "name": "hookified",
+      "versionInfo": "2.2.0",
+      "downloadLocation": "git+https://github.com/jaredwray/hookified.git",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "copyrightText": "NOASSERTION",
+      "supplier": "NOASSERTION",
+      "comment": "Build/test-only: not loaded by the shipped CLI or Web UI.",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/hookified@2.2.0"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-ignore-5.3.2",
+      "name": "ignore",
+      "versionInfo": "5.3.2",
+      "downloadLocation": "git@github.com:kaelzhang/node-ignore.git",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "copyrightText": "NOASSERTION",
+      "supplier": "NOASSERTION",
+      "comment": "Build/test-only: not loaded by the shipped CLI or Web UI.",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/ignore@5.3.2"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-ignore-7.0.17",
+      "name": "ignore",
+      "versionInfo": "7.0.17",
+      "downloadLocation": "https://github.com/kaelzhang/node-ignore.git",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "copyrightText": "NOASSERTION",
+      "supplier": "NOASSERTION",
+      "comment": "Build/test-only: not loaded by the shipped CLI or Web UI.",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/ignore@7.0.17"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-imurmurhash-0.1.4",
+      "name": "imurmurhash",
+      "versionInfo": "0.1.4",
+      "downloadLocation": "https://github.com/jensyt/imurmurhash-js",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "copyrightText": "NOASSERTION",
+      "supplier": "NOASSERTION",
+      "comment": "Build/test-only: not loaded by the shipped CLI or Web UI.",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/imurmurhash@0.1.4"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-is-extglob-2.1.1",
+      "name": "is-extglob",
+      "versionInfo": "2.1.1",
+      "downloadLocation": "jonschlinkert/is-extglob",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "copyrightText": "NOASSERTION",
+      "supplier": "NOASSERTION",
+      "comment": "Build/test-only: not loaded by the shipped CLI or Web UI.",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/is-extglob@2.1.1"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-is-glob-4.0.3",
+      "name": "is-glob",
+      "versionInfo": "4.0.3",
+      "downloadLocation": "micromatch/is-glob",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "copyrightText": "NOASSERTION",
+      "supplier": "NOASSERTION",
+      "comment": "Build/test-only: not loaded by the shipped CLI or Web UI.",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/is-glob@4.0.3"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-isexe-2.0.0",
+      "name": "isexe",
+      "versionInfo": "2.0.0",
+      "downloadLocation": "git+https://github.com/isaacs/isexe.git",
+      "filesAnalyzed": false,
+      "licenseConcluded": "ISC",
+      "licenseDeclared": "ISC",
+      "copyrightText": "NOASSERTION",
+      "supplier": "NOASSERTION",
+      "comment": "Build/test-only: not loaded by the shipped CLI or Web UI.",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/isexe@2.0.0"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-json-schema-traverse-0.4.1",
+      "name": "json-schema-traverse",
+      "versionInfo": "0.4.1",
+      "downloadLocation": "git+https://github.com/epoberezkin/json-schema-traverse.git",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "copyrightText": "NOASSERTION",
+      "supplier": "NOASSERTION",
+      "comment": "Build/test-only: not loaded by the shipped CLI or Web UI.",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/json-schema-traverse@0.4.1"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-json-schema-traverse-1.0.0",
+      "name": "json-schema-traverse",
+      "versionInfo": "1.0.0",
+      "downloadLocation": "git+https://github.com/epoberezkin/json-schema-traverse.git",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "copyrightText": "NOASSERTION",
+      "supplier": "NOASSERTION",
+      "comment": "Runtime: loaded by the shipped CLI and vendored into the Web UI bundle (dist-web/vendor/).",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/json-schema-traverse@1.0.0"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-json-stable-stringify-without-jsonify-1.0.1",
+      "name": "json-stable-stringify-without-jsonify",
+      "versionInfo": "1.0.1",
+      "downloadLocation": "git://github.com/samn/json-stable-stringify.git",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "copyrightText": "NOASSERTION",
+      "supplier": "NOASSERTION",
+      "comment": "Build/test-only: not loaded by the shipped CLI or Web UI.",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/json-stable-stringify-without-jsonify@1.0.1"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-keyv-5.6.0",
+      "name": "keyv",
+      "versionInfo": "5.6.0",
+      "downloadLocation": "git+https://github.com/jaredwray/keyv.git",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "copyrightText": "NOASSERTION",
+      "supplier": "NOASSERTION",
+      "comment": "Build/test-only: not loaded by the shipped CLI or Web UI.",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/keyv@5.6.0"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-levn-0.4.1",
+      "name": "levn",
+      "versionInfo": "0.4.1",
+      "downloadLocation": "git://github.com/gkz/levn.git",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "copyrightText": "NOASSERTION",
+      "supplier": "NOASSERTION",
+      "comment": "Build/test-only: not loaded by the shipped CLI or Web UI.",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/levn@0.4.1"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-locate-path-6.0.0",
+      "name": "locate-path",
+      "versionInfo": "6.0.0",
+      "downloadLocation": "sindresorhus/locate-path",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "copyrightText": "NOASSERTION",
+      "supplier": "NOASSERTION",
+      "comment": "Build/test-only: not loaded by the shipped CLI or Web UI.",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/locate-path@6.0.0"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-minimatch-11.0.9",
+      "name": "minimatch",
+      "versionInfo": "11.0.9",
+      "downloadLocation": "git+ssh://git@github.com/isaacs/minimatch.git",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BlueOak-1.0.0",
+      "licenseDeclared": "BlueOak-1.0.0",
+      "copyrightText": "NOASSERTION",
+      "supplier": "NOASSERTION",
+      "comment": "Build/test-only: not loaded by the shipped CLI or Web UI.",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/minimatch@11.0.9"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-ms-2.1.3",
+      "name": "ms",
+      "versionInfo": "2.1.3",
+      "downloadLocation": "vercel/ms",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "copyrightText": "NOASSERTION",
+      "supplier": "NOASSERTION",
+      "comment": "Build/test-only: not loaded by the shipped CLI or Web UI.",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/ms@2.1.3"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-natural-compare-1.4.0",
+      "name": "natural-compare",
+      "versionInfo": "1.4.0",
+      "downloadLocation": "git://github.com/litejs/natural-compare-lite.git",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "copyrightText": "NOASSERTION",
+      "supplier": "NOASSERTION",
+      "comment": "Build/test-only: not loaded by the shipped CLI or Web UI.",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/natural-compare@1.4.0"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-optionator-0.9.4",
+      "name": "optionator",
+      "versionInfo": "0.9.4",
+      "downloadLocation": "git://github.com/gkz/optionator.git",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "copyrightText": "NOASSERTION",
+      "supplier": "NOASSERTION",
+      "comment": "Build/test-only: not loaded by the shipped CLI or Web UI.",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/optionator@0.9.4"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-p-limit-3.1.0",
+      "name": "p-limit",
+      "versionInfo": "3.1.0",
+      "downloadLocation": "sindresorhus/p-limit",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "copyrightText": "NOASSERTION",
+      "supplier": "NOASSERTION",
+      "comment": "Build/test-only: not loaded by the shipped CLI or Web UI.",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/p-limit@3.1.0"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-p-locate-5.0.0",
+      "name": "p-locate",
+      "versionInfo": "5.0.0",
+      "downloadLocation": "sindresorhus/p-locate",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "copyrightText": "NOASSERTION",
+      "supplier": "NOASSERTION",
+      "comment": "Build/test-only: not loaded by the shipped CLI or Web UI.",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/p-locate@5.0.0"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-path-exists-4.0.0",
+      "name": "path-exists",
+      "versionInfo": "4.0.0",
+      "downloadLocation": "sindresorhus/path-exists",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "copyrightText": "NOASSERTION",
+      "supplier": "NOASSERTION",
+      "comment": "Build/test-only: not loaded by the shipped CLI or Web UI.",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/path-exists@4.0.0"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-path-key-3.1.1",
+      "name": "path-key",
+      "versionInfo": "3.1.1",
+      "downloadLocation": "sindresorhus/path-key",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "copyrightText": "NOASSERTION",
+      "supplier": "NOASSERTION",
+      "comment": "Build/test-only: not loaded by the shipped CLI or Web UI.",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/path-key@3.1.1"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-picomatch-4.0.7",
+      "name": "picomatch",
+      "versionInfo": "4.0.7",
+      "downloadLocation": "micromatch/picomatch",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "copyrightText": "NOASSERTION",
+      "supplier": "NOASSERTION",
+      "comment": "Build/test-only: not loaded by the shipped CLI or Web UI.",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/picomatch@4.0.7"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-prelude-ls-1.2.1",
+      "name": "prelude-ls",
+      "versionInfo": "1.2.1",
+      "downloadLocation": "git://github.com/gkz/prelude-ls.git",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "copyrightText": "NOASSERTION",
+      "supplier": "NOASSERTION",
+      "comment": "Build/test-only: not loaded by the shipped CLI or Web UI.",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/prelude-ls@1.2.1"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-punycode-2.3.1",
+      "name": "punycode",
+      "versionInfo": "2.3.1",
+      "downloadLocation": "https://github.com/mathiasbynens/punycode.js.git",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "copyrightText": "NOASSERTION",
+      "supplier": "NOASSERTION",
+      "comment": "Build/test-only: not loaded by the shipped CLI or Web UI.",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/punycode@2.3.1"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-qified-0.10.1",
+      "name": "qified",
+      "versionInfo": "0.10.1",
+      "downloadLocation": "git+https://github.com/jaredwray/qified.git",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "copyrightText": "NOASSERTION",
+      "supplier": "NOASSERTION",
+      "comment": "Build/test-only: not loaded by the shipped CLI or Web UI.",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/qified@0.10.1"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-require-from-string-2.0.2",
+      "name": "require-from-string",
+      "versionInfo": "2.0.2",
+      "downloadLocation": "floatdrop/require-from-string",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "copyrightText": "NOASSERTION",
+      "supplier": "NOASSERTION",
+      "comment": "Runtime: loaded by the shipped CLI and vendored into the Web UI bundle (dist-web/vendor/).",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/require-from-string@2.0.2"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-semver-7.8.6",
+      "name": "semver",
+      "versionInfo": "7.8.6",
+      "downloadLocation": "git+https://github.com/npm/node-semver.git",
+      "filesAnalyzed": false,
+      "licenseConcluded": "ISC",
+      "licenseDeclared": "ISC",
+      "copyrightText": "NOASSERTION",
+      "supplier": "NOASSERTION",
+      "comment": "Build/test-only: not loaded by the shipped CLI or Web UI.",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/semver@7.8.6"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-shebang-command-2.0.0",
+      "name": "shebang-command",
+      "versionInfo": "2.0.0",
+      "downloadLocation": "kevva/shebang-command",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "copyrightText": "NOASSERTION",
+      "supplier": "NOASSERTION",
+      "comment": "Build/test-only: not loaded by the shipped CLI or Web UI.",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/shebang-command@2.0.0"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-shebang-regex-3.0.0",
+      "name": "shebang-regex",
+      "versionInfo": "3.0.0",
+      "downloadLocation": "sindresorhus/shebang-regex",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "copyrightText": "NOASSERTION",
+      "supplier": "NOASSERTION",
+      "comment": "Build/test-only: not loaded by the shipped CLI or Web UI.",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/shebang-regex@3.0.0"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-tinyglobby-0.2.17",
+      "name": "tinyglobby",
+      "versionInfo": "0.2.17",
+      "downloadLocation": "git+https://github.com/SuperchupuDev/tinyglobby.git",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "copyrightText": "NOASSERTION",
+      "supplier": "NOASSERTION",
+      "comment": "Build/test-only: not loaded by the shipped CLI or Web UI.",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/tinyglobby@0.2.17"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-ts-api-utils-2.5.0",
+      "name": "ts-api-utils",
+      "versionInfo": "2.5.0",
+      "downloadLocation": "https://github.com/JoshuaKGoldberg/ts-api-utils",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "copyrightText": "NOASSERTION",
+      "supplier": "NOASSERTION",
+      "comment": "Build/test-only: not loaded by the shipped CLI or Web UI.",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/ts-api-utils@2.5.0"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-type-check-0.4.0",
+      "name": "type-check",
+      "versionInfo": "0.4.0",
+      "downloadLocation": "git://github.com/gkz/type-check.git",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "copyrightText": "NOASSERTION",
+      "supplier": "NOASSERTION",
+      "comment": "Build/test-only: not loaded by the shipped CLI or Web UI.",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/type-check@0.4.0"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-typescript-eslint-8.74.0",
+      "name": "typescript-eslint",
+      "versionInfo": "8.74.0",
+      "downloadLocation": "https://github.com/typescript-eslint/typescript-eslint.git",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "copyrightText": "NOASSERTION",
+      "supplier": "NOASSERTION",
+      "comment": "Build/test-only: not loaded by the shipped CLI or Web UI.",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/typescript-eslint@8.74.0"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-typescript-5.9.3",
+      "name": "typescript",
+      "versionInfo": "5.9.3",
+      "downloadLocation": "https://github.com/microsoft/TypeScript.git",
+      "filesAnalyzed": false,
+      "licenseConcluded": "Apache-2.0",
+      "licenseDeclared": "Apache-2.0",
+      "copyrightText": "NOASSERTION",
+      "supplier": "NOASSERTION",
+      "comment": "Build/test-only: not loaded by the shipped CLI or Web UI.",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/typescript@5.9.3"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-undici-types-8.9.0",
+      "name": "undici-types",
+      "versionInfo": "8.9.0",
+      "downloadLocation": "git+https://github.com/nodejs/undici.git",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "copyrightText": "NOASSERTION",
+      "supplier": "NOASSERTION",
+      "comment": "Build/test-only: not loaded by the shipped CLI or Web UI.",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/undici-types@8.9.0"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-uri-js-4.4.1",
+      "name": "uri-js",
+      "versionInfo": "4.4.1",
+      "downloadLocation": "http://github.com/garycourt/uri-js",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-2-Clause",
+      "licenseDeclared": "BSD-2-Clause",
+      "copyrightText": "NOASSERTION",
+      "supplier": "NOASSERTION",
+      "comment": "Build/test-only: not loaded by the shipped CLI or Web UI.",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/uri-js@4.4.1"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-which-2.0.2",
+      "name": "which",
+      "versionInfo": "2.0.2",
+      "downloadLocation": "git://github.com/isaacs/node-which.git",
+      "filesAnalyzed": false,
+      "licenseConcluded": "ISC",
+      "licenseDeclared": "ISC",
+      "copyrightText": "NOASSERTION",
+      "supplier": "NOASSERTION",
+      "comment": "Build/test-only: not loaded by the shipped CLI or Web UI.",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/which@2.0.2"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-word-wrap-1.2.5",
+      "name": "word-wrap",
+      "versionInfo": "1.2.5",
+      "downloadLocation": "jonschlinkert/word-wrap",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "copyrightText": "NOASSERTION",
+      "supplier": "NOASSERTION",
+      "comment": "Build/test-only: not loaded by the shipped CLI or Web UI.",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/word-wrap@1.2.5"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-yocto-queue-0.1.0",
+      "name": "yocto-queue",
+      "versionInfo": "0.1.0",
+      "downloadLocation": "sindresorhus/yocto-queue",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "copyrightText": "NOASSERTION",
+      "supplier": "NOASSERTION",
+      "comment": "Build/test-only: not loaded by the shipped CLI or Web UI.",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/yocto-queue@0.1.0"
+        }
+      ]
+    }
+  ]
+}

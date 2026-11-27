@@ -1,0 +1,47 @@
+{
+  "description": "PageIntegrity — API 取数完整性审计器 (P034). Local, offline, CPU-only.",
+  "engines": {
+    "node": ">=24"
+  },
+  "license": "MIT",
+  "name": "pageintegrity",
+  "packageManager": "pnpm@10.34.9",
+  "private": true,
+  "scripts": {
+    "audit:licenses": "node scripts/audit_licenses.mjs",
+    "build": "tsc -p tsconfig.build.json",
+    "build:web": "node scripts/build-web.mjs",
+    "lint": "eslint .",
+    "measure:perf": "node scripts/measure_perf.mjs",
+    "pageintegrity": "node bin/pageintegrity",
+    "release:generate": "node scripts/generate_release_files.mjs",
+    "test": "pnpm test:core && pnpm test:contract && pnpm test:hash && pnpm test:report-schema && pnpm test:cli && pnpm test:web && pnpm test:integration",
+    "test:cli": "pnpm build && node --test tests/cli/*.test.ts",
+    "test:contract": "node scripts/test-contract.mjs",
+    "test:core": "node --test tests/core/*.test.ts",
+    "test:e2e": "pnpm build:web && node --test tests/e2e/*.test.ts",
+    "test:integration": "pnpm build:web && node --test tests/integration/*.test.ts",
+    "test:web": "pnpm build:web && node --test tests/web/*.test.ts",
+    "test:hash": "node scripts/test-hash.mjs",
+    "test:report-schema": "node scripts/test-report-schema.mjs",
+    "test:s0": "node scripts/run_s0_gate.mjs && python3 scripts/verify_s0_independent.py --input evidence/s0/raw-results.jsonl",
+    "typecheck": "tsc --noEmit",
+    "verify:release": "node scripts/verify_release.mjs",
+    "fixtures:generate": "node scripts/generate_s0_cases.ts --fixed --out fixtures/s0/fixed && node scripts/generate_s0_cases.ts --generated --seed 20261127 --count 1000 --out fixtures/s0/generator",
+    "fixtures:validate": "node scripts/validate-s0-fixtures.mjs",
+    "fixtures:reproduce": "node scripts/reproduce-s0-fixtures.mjs --seed 20261127"
+  },
+  "type": "module",
+  "version": "0.1.0",
+  "devDependencies": {
+    "@eslint/js": "10.0.1",
+    "@types/node": "^26.6.11",
+    "ajv": "8.20.0",
+    "ajv-formats": "3.0.1",
+    "canonicalize": "5.1.0",
+    "eslint": "10.15.0",
+    "globals": "17.14.0",
+    "typescript": "5.9.3",
+    "typescript-eslint": "8.74.0"
+  }
+}

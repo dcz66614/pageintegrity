@@ -1,0 +1,152 @@
+{
+  "caseId": "case-0811",
+  "seed": 20261127,
+  "index": 811,
+  "labels": [],
+  "expectedVerdict": "COMPLETE",
+  "trace": {
+    "schema": "pageintegrity.trace/v1",
+    "run": {
+      "id": "s0-case-0811",
+      "startedAt": "2026-11-27T00:00:00Z",
+      "finishedAt": "2026-11-27T00:00:02Z",
+      "source": {
+        "kind": "GENERIC",
+        "label": "synthetic-s0",
+        "producer": "s0-fixture-generator",
+        "producerVersion": "1.0.0"
+      }
+    },
+    "capture": {
+      "mode": "INSTRUMENTED"
+    },
+    "scope": {
+      "sha256": "d569bfb6a13fb85201fdc9c0b585bfbf9125abccddbbd4a315fd609048f8b77c"
+    },
+    "snapshot": {
+      "kind": "SOURCE_SNAPSHOT",
+      "id": "snapshot-2026-11-27-s0",
+      "capturedAt": "2026-11-27T00:00:00Z",
+      "scopeSha256": "d569bfb6a13fb85201fdc9c0b585bfbf9125abccddbbd4a315fd609048f8b77c"
+    },
+    "key": {
+      "path": "/id",
+      "type": "STRING",
+      "encoding": "PLAIN",
+      "uniqueWithinSnapshot": true,
+      "uniquenessBasis": "SOURCE_CONSTRAINT"
+    },
+    "expectedTotal": {
+      "value": 4,
+      "basis": "SOURCE_COUNT",
+      "snapshotId": "snapshot-2026-11-27-s0",
+      "scopeSha256": "d569bfb6a13fb85201fdc9c0b585bfbf9125abccddbbd4a315fd609048f8b77c"
+    },
+    "pages": [
+      {
+        "index": 0,
+        "requestCursor": null,
+        "returnCursor": {
+          "encoding": "PLAIN",
+          "value": "page:1"
+        },
+        "hasMore": true,
+        "recordsCaptured": true,
+        "records": [
+          {
+            "key": "id-001",
+            "rowSha256": "ef065473b1dea8f4b1ec300bdd8823ef6e852be85f7f1f2fc355d83be6b243fd"
+          }
+        ],
+        "pageSha256": "bd4c0e459996156adab2632e92eccc195b7d7ce90ea0a9d19ceee1ff5e288a25"
+      },
+      {
+        "index": 1,
+        "requestCursor": {
+          "encoding": "PLAIN",
+          "value": "page:1"
+        },
+        "returnCursor": {
+          "encoding": "PLAIN",
+          "value": "page:2"
+        },
+        "hasMore": true,
+        "recordsCaptured": true,
+        "records": [],
+        "pageSha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+      },
+      {
+        "index": 2,
+        "requestCursor": {
+          "encoding": "PLAIN",
+          "value": "page:2"
+        },
+        "returnCursor": {
+          "encoding": "PLAIN",
+          "value": "page:3"
+        },
+        "hasMore": true,
+        "recordsCaptured": true,
+        "records": [
+          {
+            "key": "id-002",
+            "rowSha256": "17ac614c5ca8cea3cac75eaf0f8f6bc6e5b8baa2200815b44d6846d66a811634"
+          },
+          {
+            "key": "id-003",
+            "rowSha256": "dd5573b76e5676afdf979251b376ac91caa64bfb838f8e17efaa83dd2f7fcb5d"
+          }
+        ],
+        "pageSha256": "df9b01257e74e4abfa67082543be9e231da8fc8adaf39f6e90a41a2a80b637c7"
+      },
+      {
+        "index": 3,
+        "requestCursor": {
+          "encoding": "PLAIN",
+          "value": "page:3"
+        },
+        "returnCursor": null,
+        "hasMore": false,
+        "recordsCaptured": true,
+        "records": [
+          {
+            "key": "id-004",
+            "rowSha256": "313c59390f9d4a9fb9acaf6c70e9327e8915ffaf290c9762a66d563e87922c73"
+          }
+        ],
+        "pageSha256": "e6e05b3992198a78fcd39432970e438eaf619372fb4854e2a97af2049dd26407"
+      }
+    ],
+    "output": {
+      "path": "output.jsonl",
+      "format": "JSONL",
+      "sha256": "35bdfd8c955820ce5d8b7017a96d82480de31032ee9c6e02a75eeb630cc3c4a2",
+      "recordCount": 4
+    }
+  },
+  "output": {
+    "format": "JSONL",
+    "records": [
+      {
+        "id": "id-001",
+        "name": "alpha",
+        "value": 22
+      },
+      {
+        "id": "id-002",
+        "name": "theta",
+        "value": 265
+      },
+      {
+        "id": "id-003",
+        "name": "gamma",
+        "value": 141
+      },
+      {
+        "id": "id-004",
+        "name": "eta",
+        "value": 165
+      }
+    ]
+  }
+}
